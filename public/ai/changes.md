@@ -1,6 +1,19 @@
 # Recent changes to the Bedrock model data
 
-New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-01.
+New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-02.
+
+## 2026-12-02
+
+### New models (4)
+- Amazon Ergo 1.0 (Amazon)
+- OpenAI Daybreak Blue: GPT-6 Luna (OpenAI)
+- OpenAI Daybreak Blue: GPT-6 Sol (OpenAI)
+- OpenAI Daybreak Red: GPT-6 Cyber (OpenAI)
+
+### Price changes (3 models)
+- OpenAI GPT-6 Astra: us-east-1 regional cacheRead $6.6 → $1.1 (+4 more prices)
+- OpenAI GPT-6.1 Sol: mx-central-1 global cacheRead $0.1 → $0.6
+- OpenAI GPT-6.2 Astra: us-east-1 global input $8 → $24 (+2 more prices)
 
 ## 2026-11-26
 
