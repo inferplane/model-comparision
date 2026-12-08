@@ -1,6 +1,11 @@
 # Recent changes to the Bedrock model data
 
-New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-07.
+New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-08.
+
+## 2026-12-08
+
+### Availability changes (1 models)
+- Claude Sonnet 5.5: geo regions 18 → 20
 
 ## 2026-12-04
 
