@@ -1,6 +1,11 @@
 # Recent changes to the Bedrock model data
 
-New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-08.
+New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-09.
+
+## 2026-12-09
+
+### Price changes (1 models)
+- OpenAI Daybreak Blue: GPT-5.6 Sol: us-east-1 regional input $4.4 → $5.5 (+113 more prices)
 
 ## 2026-12-08
 

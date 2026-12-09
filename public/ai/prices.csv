@@ -1725,7 +1725,7 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "gpt-oss-20b",OpenAI,us-east-1,regional,0.07,0.3,,,,,,In-region
 "gpt-oss-20b",OpenAI,us-east-2,regional,0.07,0.3,,,,,,In-region
 "gpt-oss-20b",OpenAI,us-west-2,regional,0.07,0.3,,,,,,In-region
-"OpenAI Daybreak Blue: GPT-5.6 Sol",OpenAI,us-east-2,regional,4.4,22,0.44,5.5,272000,8.8,33,In-region
+"OpenAI Daybreak Blue: GPT-5.6 Sol",OpenAI,us-east-2,regional,5.5,33,0.55,6.875,272000,11,49.5,In-region
 "OpenAI Daybreak Blue: GPT-6 Luna",OpenAI,af-south-1,global,0.1,0.5,0.01,0.125,,0.2,0.75,Global CRIS
 "OpenAI Daybreak Blue: GPT-6 Luna",OpenAI,ap-east-2,global,0.1,0.5,0.01,0.125,,0.2,0.75,Global CRIS
 "OpenAI Daybreak Blue: GPT-6 Luna",OpenAI,ap-northeast-1,global,0.1,0.5,0.01,0.125,,0.2,0.75,Global CRIS
