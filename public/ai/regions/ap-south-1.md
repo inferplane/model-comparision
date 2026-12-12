@@ -136,7 +136,7 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | GPT-5.6 Luna | OpenAI | openai.gpt-5.6-luna | no | no | yes | yes | 1.05M | 128K | 24.0 | - | - | - | - | - | $0.22 / $1.32 | $0.022 / $0.275 | $0.20 / $1.20 | $0.02 / $0.25 | >272K $0.44 / $1.98 | - |
 | GPT-5.6 Terra | OpenAI | openai.gpt-5.6-terra | no | no | yes | yes | 1.05M | 128K | 32.0 | - | - | - | - | - | $2.20 / $13.20 | $0.22 / $2.75 | $2.00 / $12.00 | $0.20 / $2.50 | >272K $4.40 / $19.80 | - |
 | gpt-oss-120b | OpenAI | openai.gpt-oss-120b | yes | yes | no | no | 128K | 16K | 4.0 | - | - | - | - | - | $0.18 / $0.71 | - | - | - | - | - |
-| gpt-oss-20b | OpenAI | openai.gpt-oss-20b | yes | yes | no | no | 128K | 16K | - | - | - | 147 | 2026-12-10 | - | $0.08 / $0.35 | - | - | - | - | - |
+| gpt-oss-20b | OpenAI | openai.gpt-oss-20b-1:0 | yes | yes | no | no | 128K | 16K | - | - | - | 147 | 2026-12-10 | - | $0.08 / $0.35 | - | - | - | - | - |
 | OpenAI Daybreak Blue: GPT-6 Luna | OpenAI | openai.gpt-daybreak-blue-6-luna | no | no | no | yes | 1.05M | 128K | - | - | - | - | - | - | - | - | $0.10 / $0.50 | $0.01 / $0.125 | >? global $0.20 / $0.75 | - |
 | OpenAI Daybreak Blue: GPT-6 Sol | OpenAI | openai.gpt-daybreak-blue-6-sol | no | no | no | yes | 1.05M | 128K | - | - | - | - | - | - | - | - | $2.00 / $10.00 | $0.20 / $2.50 | >? global $4.00 / $15.00 | - |
 | OpenAI Daybreak Red: GPT-6 Cyber | OpenAI | openai.gpt-6-cyber | no | no | no | yes | 1.05M | 128K | - | - | - | - | - | - | - | - | $20.00 / $100 | $2.00 / $25.00 | >? global $40.00 / $150 | - |
