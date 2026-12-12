@@ -1,6 +1,6 @@
 # Amazon Bedrock model comparison: us-west-2
 
-Generated 2026-12-11 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 141 models that can be invoked from **us-west-2** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
+Generated 2026-12-12 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 142 models that can be invoked from **us-west-2** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
 
 ## How to read this
 
@@ -20,9 +20,10 @@ Generated 2026-12-11 from the AWS Price List, AWS Bedrock model cards, and Artif
 ## Highest Intelligence Index available in us-west-2
 
 - Claude Fable 5.2 (Anthropic): Intelligence 65.0, cheapest 4:1 blended $14.40 per 1M tokens
-- OpenAI GPT-6.2 Astra (OpenAI): Intelligence 62.0, cheapest 4:1 blended $15.84 per 1M tokens
+- OpenAI GPT-6.3 Astra (OpenAI): Intelligence 64.0, cheapest 4:1 blended $14.40 per 1M tokens
+- OpenAI GPT-6.2 Astra (OpenAI): Intelligence 62.0, cheapest 4:1 blended $33.44 per 1M tokens
 - Claude Opus 5.5 (Anthropic): Intelligence 59.0, cheapest 4:1 blended $7.20 per 1M tokens
-- OpenAI GPT-6 Astra (OpenAI): Intelligence 57.0, cheapest 4:1 blended $18.00 per 1M tokens
+- OpenAI GPT-6 Astra (OpenAI): Intelligence 57.0, cheapest 4:1 blended $108 per 1M tokens
 - OpenAI GPT-6.2 Sol (OpenAI): Intelligence 57.0, cheapest 4:1 blended $3.60 per 1M tokens
 - Claude Sonnet 5.5 (Anthropic): Intelligence 55.0, cheapest 4:1 blended $3.60 per 1M tokens
 - OpenAI GPT-6.1 Sol (OpenAI): Intelligence 55.0, cheapest 4:1 blended $11.60 per 1M tokens
@@ -30,7 +31,6 @@ Generated 2026-12-11 from the AWS Price List, AWS Bedrock model cards, and Artif
 - Claude Fable 5.1 (Anthropic): Intelligence 49.0, cheapest 4:1 blended $18.00 per 1M tokens
 - Kimi K3.1 (Moonshot AI): Intelligence 47.0, cheapest 4:1 blended $7.20 per 1M tokens
 - Claude Opus 5 (Anthropic): Intelligence 44.0, cheapest 4:1 blended $9.00 per 1M tokens
-- OpenAI GPT-6 Sol (OpenAI): Intelligence 44.0, cheapest 4:1 blended $3.60 per 1M tokens
 
 ## Cost/performance frontier in us-west-2
 
@@ -163,13 +163,14 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | OpenAI Daybreak Blue: GPT-6 Sol | OpenAI | openai.gpt-daybreak-blue-6-sol | no | no | yes | yes | 1.05M | 128K | - | - | - | - | - | - | $2.20 / $11.00 | $0.22 / $2.75 | $2.00 / $10.00 | $0.20 / $2.50 | >? $4.40 / $16.50 | - |
 | OpenAI Daybreak Red: GPT-6 Cyber | OpenAI | openai.gpt-6-cyber | no | no | yes | yes | 1.05M | 128K | - | - | - | - | - | - | $22.00 / $110 | $2.20 / $27.50 | $20.00 / $100 | $2.00 / $25.00 | >? $44.00 / $165 | - |
 | OpenAI GPT-5.6 Sol | OpenAI | openai.gpt-5.6-sol | no | no | yes | yes | 1.05M | 128K | - | - | - | 121 | 2026-12-10 | - | $5.50 / $33.00 | $0.55 / $6.875 | $5.00 / $30.00 | $0.50 / $6.25 | >272K $11.00 / $49.50 | - |
-| OpenAI GPT-6 Astra | OpenAI | openai.gpt-6-astra | no | yes (mantle endpoint only) | yes | yes | 1.05M | 128K | 57.0 | - | - | - | - | - | $66.00 / $330 | $6.60 / $82.50 | $10.00 / $50.00 | $1.00 / $12.50 | >272K $132 / $82.50 | - |
+| OpenAI GPT-6 Astra | OpenAI | openai.gpt-6-astra | no | yes (mantle endpoint only) | yes | yes | 1.05M | 128K | 57.0 | - | - | - | - | - | $66.00 / $330 | $6.60 / $13.75 | $60.00 / $300 | $1.00 / $12.50 | >272K $132 / $495 | - |
 | OpenAI GPT-6 Luna | OpenAI | openai.gpt-6-luna | no | no | yes | yes | 1.05M | 128K | 28.0 | - | - | - | - | - | $0.11 / $0.55 | $0.011 / $0.1375 | $0.10 / $0.50 | $0.01 / $0.125 | >272K $0.22 / $0.825 | - |
 | OpenAI GPT-6 Sol | OpenAI | openai.gpt-6-sol | no | no | yes | yes | 1.05M | 128K | 44.0 | - | - | - | - | - | $2.20 / $11.00 | $0.22 / $2.75 | $2.00 / $10.00 | $0.20 / $2.50 | >272K $4.40 / $16.50 | - |
-| OpenAI GPT-6.1 Sol | OpenAI | openai.gpt-6.1-sol | no | no | yes | yes | 1M | 131K | 55.0 | - | 54.2 | 63 | - | hle, scicode, outputTokensPerSecond: 2026-10-11 (https://artificialanalysis.ai/models/gpt-6-1-sol) | $13.20 / $66.00 | $0.11 / $16.50 | $12.00 / $10.00 | $0.60 / $15.00 | >272K $26.40 / $99.00 | - |
+| OpenAI GPT-6.1 Sol | OpenAI | openai.gpt-6.1-sol | no | no | yes | yes | 1M | 131K | 55.0 | - | 54.2 | 63 | - | hle, scicode, outputTokensPerSecond: 2026-10-11 (https://artificialanalysis.ai/models/gpt-6-1-sol) | $13.20 / $66.00 | $0.11 / $2.75 | $12.00 / $10.00 | $0.10 / $15.00 | >272K $4.40 / $16.50 | - |
 | OpenAI GPT-6.1 Terra | OpenAI | openai.gpt-6.1-terra | no | no | yes | yes | 1.05M | 128K | 51.0 | - | - | - | - | - | $1.10 / $5.50 | $0.055 / $1.375 | $1.00 / $5.00 | $0.05 / $1.25 | >272K $2.20 / $8.25 | - |
-| OpenAI GPT-6.2 Astra | OpenAI | openai.gpt-6.2-astra | no | no | yes | yes | 1.05M | 128K | 62.0 | - | - | - | - | - | $8.80 / $44.00 | $1.32 / $11.00 | $24.00 / $40.00 | $1.20 / $10.00 | >272K $17.60 / $66.00 | - |
+| OpenAI GPT-6.2 Astra | OpenAI | openai.gpt-6.2-astra | no | no | yes | yes | 1.05M | 128K | 62.0 | - | - | - | - | - | $8.80 / $132 | $1.32 / $33.00 | $24.00 / $120 | $1.20 / $10.00 | >272K $52.80 / $198 | - |
 | OpenAI GPT-6.2 Sol | OpenAI | openai.gpt-6.2-sol | no | no | yes | yes | 1.05M | 128K | 57.0 | - | - | - | - | - | $2.20 / $11.00 | $0.11 / $2.75 | $2.00 / $10.00 | $0.10 / $2.50 | >272K $4.40 / $16.50 | - |
+| OpenAI GPT-6.3 Astra | OpenAI | - | no | yes? | yes? | yes? | 미확인 | 미확인 | 64.0 | - | - | - | - | - | $8.80 / $44.00 | $0.44 / $11.00 | $8.00 / $40.00 | $0.40 / $10.00 | >? $17.60 / $66.00 | - |
 | Qwen3 235B A22B 2507 | Qwen | qwen.qwen3-235b-a22b-2507-v1:0 | yes | yes | no | no | 256K | 8K | - | - | - | 55 | 2026-12-10 | - | $0.22 / $0.88 | - | - | - | - | - |
 | Qwen3 32B | Qwen | qwen.qwen3-32b-v1:0 | yes | yes | no | no | 32K | 8K | - | - | - | 28 | 2026-12-10 | - | $0.15 / $0.60 | - | - | - | - | - |
 | Qwen3 Coder 30B A3B | Qwen | qwen.qwen3-coder-30b-a3b-v1:0 | yes | yes | no | no | 256K | 16K | - | - | - | 215 | 2026-12-10 | - | $0.15 / $0.60 | - | - | - | - | March 30, 2027 |

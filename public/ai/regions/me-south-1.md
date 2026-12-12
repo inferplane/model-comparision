@@ -1,6 +1,6 @@
 # Amazon Bedrock model comparison: me-south-1
 
-Generated 2026-12-11 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 58 models that can be invoked from **me-south-1** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
+Generated 2026-12-12 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 59 models that can be invoked from **me-south-1** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
 
 ## How to read this
 
@@ -20,6 +20,7 @@ Generated 2026-12-11 from the AWS Price List, AWS Bedrock model cards, and Artif
 ## Highest Intelligence Index available in me-south-1
 
 - Claude Fable 5.2 (Anthropic): Intelligence 65.0, cheapest 4:1 blended $14.40 per 1M tokens
+- OpenAI GPT-6.3 Astra (OpenAI): Intelligence 64.0, cheapest 4:1 blended - per 1M tokens
 - Claude Opus 5.5 (Anthropic): Intelligence 59.0, cheapest 4:1 blended $7.20 per 1M tokens
 - Claude Sonnet 5.5 (Anthropic): Intelligence 55.0, cheapest 4:1 blended $3.60 per 1M tokens
 - Claude Fable 5.1 (Anthropic): Intelligence 49.0, cheapest 4:1 blended $18.00 per 1M tokens
@@ -30,7 +31,6 @@ Generated 2026-12-11 from the AWS Price List, AWS Bedrock model cards, and Artif
 - GPT-5.6 Luna (OpenAI): Intelligence 24.0, cheapest 4:1 blended $0.40 per 1M tokens
 - Claude Opus 4 (Anthropic): Intelligence 16.6, cheapest 4:1 blended - per 1M tokens
 - Claude 3.7 Sonnet (Anthropic): Intelligence 15.3, cheapest 4:1 blended - per 1M tokens
-- Claude 3.5 Haiku (Anthropic): Intelligence 8.9, cheapest 4:1 blended - per 1M tokens
 
 ## Cost/performance frontier in me-south-1
 
@@ -100,6 +100,7 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | GPT-5.6 Luna | OpenAI | openai.gpt-5.6-luna | no | no | no | yes | 1.05M | 128K | 24.0 | - | - | - | - | - | - | - | $0.20 / $1.20 | $0.02 / $0.25 | >272K global $0.40 / $1.80 | - |
 | GPT-5.6 Terra | OpenAI | openai.gpt-5.6-terra | no | no | no | yes | 1.05M | 128K | 32.0 | - | - | - | - | - | - | - | $2.00 / $12.00 | $0.20 / $2.50 | >272K global $4.00 / $18.00 | - |
 | OpenAI GPT-5.6 Sol | OpenAI | openai.gpt-5.6-sol | no | no | no | yes | 1.05M | 128K | - | - | - | 121 | 2026-12-10 | - | - | - | $5.00 / $30.00 | $0.50 / $6.25 | >272K global $10.00 / $45.00 | - |
+| OpenAI GPT-6.3 Astra | OpenAI | - | no | yes? | yes? | yes? | 미확인 | 미확인 | 64.0 | - | - | - | - | - | - | - | - | - | - | - |
 | TwelveLabs Pegasus 1.2 | TwelveLabs | - | yes | yes? | yes? | yes? | 미확인 | 미확인 | - | - | - | - | - | - | - | - | - / $7.50 | - | - | - |
 | TwelveLabs Pegasus 1.5 | TwelveLabs | - | yes | yes? | yes? | yes? | 미확인 | 미확인 | - | - | - | - | - | - | - | - | - / $7.50 | - | - | - |
 | Grok 4.6 | xAI | xai.grok-4.6 | yes | no | no | yes | 500K | 500K | - | - | - | 84 | 2026-12-10 | - | $2.20 / $6.60 | $0.55 / - | $2.00 / $6.00 | $0.50 / - | - | - |

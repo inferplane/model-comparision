@@ -1,6 +1,6 @@
 # Amazon Bedrock model comparison: ap-east-1
 
-Generated 2026-12-11 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 35 models that can be invoked from **ap-east-1** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
+Generated 2026-12-12 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 36 models that can be invoked from **ap-east-1** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
 
 ## How to read this
 
@@ -19,6 +19,7 @@ Generated 2026-12-11 from the AWS Price List, AWS Bedrock model cards, and Artif
 
 ## Highest Intelligence Index available in ap-east-1
 
+- OpenAI GPT-6.3 Astra (OpenAI): Intelligence 64.0, cheapest 4:1 blended - per 1M tokens
 - Claude Opus 4 (Anthropic): Intelligence 16.6, cheapest 4:1 blended - per 1M tokens
 - Claude 3.7 Sonnet (Anthropic): Intelligence 15.3, cheapest 4:1 blended - per 1M tokens
 - Claude 3.5 Haiku (Anthropic): Intelligence 8.9, cheapest 4:1 blended - per 1M tokens
@@ -30,7 +31,6 @@ Generated 2026-12-11 from the AWS Price List, AWS Bedrock model cards, and Artif
 - Mistral Large 2407 (Mistral): Intelligence 6.8, cheapest 4:1 blended - per 1M tokens
 - Claude 3 Sonnet (Anthropic): Intelligence 5.9, cheapest 4:1 blended - per 1M tokens
 - Claude 2.1 (Anthropic): Intelligence 5.6, cheapest 4:1 blended - per 1M tokens
-- Claude 2.0 (Anthropic): Intelligence 5.5, cheapest 4:1 blended - per 1M tokens
 
 ## Cost/performance frontier in ap-east-1
 
@@ -75,5 +75,6 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | Meta Llama 2 Chat 13B | Meta | - | yes | yes? | yes? | no | 미확인 | 미확인 | 5.3 | - | - | - | 2026-11-10 | - | - | - | - | - | - | - |
 | Meta Llama 2 Chat 70B | Meta | - | yes | yes? | yes? | no | 미확인 | 미확인 | 5.3 | - | - | - | 2026-11-10 | - | - | - | - | - | - | - |
 | Mistral Large 2407 | Mistral | - | yes | yes? | yes? | no | 미확인 | 미확인 | 6.8 | - | - | - | 2026-11-10 | - | - | - | - | - | - | - |
+| OpenAI GPT-6.3 Astra | OpenAI | - | no | yes? | yes? | yes? | 미확인 | 미확인 | 64.0 | - | - | - | - | - | - | - | - | - | - | - |
 | TwelveLabs Pegasus 1.2 | TwelveLabs | - | yes | yes? | yes? | yes? | 미확인 | 미확인 | - | - | - | - | - | - | - | - | - | - | - | - |
 | TwelveLabs Pegasus 1.5 | TwelveLabs | - | yes | yes? | yes? | yes? | 미확인 | 미확인 | - | - | - | - | - | - | - | - | - | - | - | - |

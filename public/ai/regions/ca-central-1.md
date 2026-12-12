@@ -1,6 +1,6 @@
 # Amazon Bedrock model comparison: ca-central-1
 
-Generated 2026-12-11 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 79 models that can be invoked from **ca-central-1** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
+Generated 2026-12-12 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 80 models that can be invoked from **ca-central-1** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
 
 ## How to read this
 
@@ -20,6 +20,7 @@ Generated 2026-12-11 from the AWS Price List, AWS Bedrock model cards, and Artif
 ## Highest Intelligence Index available in ca-central-1
 
 - Claude Fable 5.2 (Anthropic): Intelligence 65.0, cheapest 4:1 blended $14.40 per 1M tokens
+- OpenAI GPT-6.3 Astra (OpenAI): Intelligence 64.0, cheapest 4:1 blended $14.40 per 1M tokens
 - OpenAI GPT-6.2 Astra (OpenAI): Intelligence 62.0, cheapest 4:1 blended $15.84 per 1M tokens
 - Claude Opus 5.5 (Anthropic): Intelligence 59.0, cheapest 4:1 blended $7.20 per 1M tokens
 - OpenAI GPT-6 Astra (OpenAI): Intelligence 57.0, cheapest 4:1 blended $18.00 per 1M tokens
@@ -30,7 +31,6 @@ Generated 2026-12-11 from the AWS Price List, AWS Bedrock model cards, and Artif
 - Claude Fable 5.1 (Anthropic): Intelligence 49.0, cheapest 4:1 blended $18.00 per 1M tokens
 - Kimi K3.1 (Moonshot AI): Intelligence 47.0, cheapest 4:1 blended $7.20 per 1M tokens
 - Claude Opus 5 (Anthropic): Intelligence 44.0, cheapest 4:1 blended $9.00 per 1M tokens
-- OpenAI GPT-6 Sol (OpenAI): Intelligence 44.0, cheapest 4:1 blended $3.60 per 1M tokens
 
 ## Cost/performance frontier in ca-central-1
 
@@ -120,6 +120,7 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | OpenAI GPT-6.1 Terra | OpenAI | openai.gpt-6.1-terra | no | no | yes | yes | 1.05M | 128K | 51.0 | - | - | - | - | - | $1.10 / $5.50 | $0.055 / $1.375 | $1.00 / $5.00 | $0.05 / $1.25 | >272K $2.20 / $8.25 | - |
 | OpenAI GPT-6.2 Astra | OpenAI | openai.gpt-6.2-astra | no | no | yes | yes | 1.05M | 128K | 62.0 | - | - | - | - | - | $8.80 / $44.00 | $1.32 / $11.00 | $24.00 / $40.00 | $0.40 / $30.00 | >272K $52.80 / $198 | - |
 | OpenAI GPT-6.2 Sol | OpenAI | openai.gpt-6.2-sol | no | no | yes | yes | 1.05M | 128K | 57.0 | - | - | - | - | - | $2.20 / $11.00 | $0.11 / $2.75 | $2.00 / $10.00 | $0.10 / $2.50 | >272K $4.40 / $16.50 | - |
+| OpenAI GPT-6.3 Astra | OpenAI | - | no | yes? | yes? | yes? | 미확인 | 미확인 | 64.0 | - | - | - | - | - | $8.80 / $44.00 | $0.44 / $11.00 | $8.00 / $40.00 | $0.40 / $10.00 | >? $17.60 / $66.00 | - |
 | TwelveLabs Pegasus 1.2 | TwelveLabs | - | yes | yes? | yes? | yes? | 미확인 | 미확인 | - | - | - | - | - | - | - | - | - / $7.50 | - | - | - |
 | TwelveLabs Pegasus 1.5 | TwelveLabs | - | yes | yes? | yes? | yes? | 미확인 | 미확인 | - | - | - | - | - | - | - | - | - / $7.50 | - | - | - |
 | Grok 4.6 | xAI | xai.grok-4.6 | yes | no | yes | yes | 500K | 500K | - | - | - | 84 | 2026-12-10 | - | $2.20 / $6.60 | $0.55 / - | $2.00 / $6.00 | $0.50 / - | - | - |

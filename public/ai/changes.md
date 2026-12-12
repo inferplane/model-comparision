@@ -1,6 +1,16 @@
 # Recent changes to the Bedrock model data
 
-New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-11.
+New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-12.
+
+## 2026-12-12
+
+### New models (1)
+- OpenAI GPT-6.3 Astra (OpenAI)
+
+### Price changes (3 models)
+- OpenAI GPT-6 Astra: us-west-2 global input $10 → $60 (+1 more prices)
+- OpenAI GPT-6.1 Sol: us-west-2 global cacheRead $0.6 → $0.1
+- OpenAI GPT-6.2 Astra: us-west-2 regional output $44 → $132 (+1 more prices)
 
 ## 2026-12-09
 
@@ -65,8 +75,3 @@ New and removed models, price changes (Standard tier, input/output/cache read), 
 
 ### Availability changes (1 models)
 - GPT-5.4: geo regions 3 → 5
-
-## 2026-11-11
-
-### New models (1)
-- Kimi K3.1 (Moonshot AI)

@@ -1,6 +1,6 @@
 # Amazon Bedrock model comparison
 
-> Prices (USD per 1M tokens), context windows, cache pricing, in-region / Geo CRIS / Global CRIS availability per Region, EOL dates, and Artificial Analysis benchmark scores for every Amazon Bedrock model. Rebuilt daily from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Last generated 2026-12-11. The interactive site (https://inferplane.github.io/model-comparision/) is a JavaScript app; use these static files instead.
+> Prices (USD per 1M tokens), context windows, cache pricing, in-region / Geo CRIS / Global CRIS availability per Region, EOL dates, and Artificial Analysis benchmark scores for every Amazon Bedrock model. Rebuilt daily from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Last generated 2026-12-12. The interactive site (https://inferplane.github.io/model-comparision/) is a JavaScript app; use these static files instead.
 
 ## Start here
 
@@ -39,6 +39,7 @@
 - [me-south-1](https://inferplane.github.io/model-comparision/ai/regions/me-south-1.md)
 - [mx-central-1](https://inferplane.github.io/model-comparision/ai/regions/mx-central-1.md)
 - [sa-east-1](https://inferplane.github.io/model-comparision/ai/regions/sa-east-1.md)
+- [sa-west-1](https://inferplane.github.io/model-comparision/ai/regions/sa-west-1.md)
 - [us-east-1](https://inferplane.github.io/model-comparision/ai/regions/us-east-1.md)
 - [us-east-2](https://inferplane.github.io/model-comparision/ai/regions/us-east-2.md)
 - [us-west-1](https://inferplane.github.io/model-comparision/ai/regions/us-west-1.md)
