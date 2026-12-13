@@ -2134,43 +2134,43 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "OpenAI GPT-6.2 Sol",OpenAI,us-west-1,global,2,10,0.1,2.5,272000,4,15,Global CRIS
 "OpenAI GPT-6.2 Sol",OpenAI,us-west-2,regional,2.2,11,0.11,2.75,272000,4.4,16.5,Geo CRIS
 "OpenAI GPT-6.2 Sol",OpenAI,us-west-2,global,2,10,0.1,2.5,272000,4,15,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,af-south-1,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ap-east-2,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ap-northeast-1,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ap-northeast-2,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ap-northeast-3,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ap-south-1,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ap-south-2,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ap-southeast-1,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ap-southeast-2,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ap-southeast-3,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ap-southeast-4,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ap-southeast-5,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ap-southeast-6,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ap-southeast-7,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ca-central-1,regional,8.8,44,0.44,11,,17.6,66,In-region+Geo CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ca-central-1,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ca-west-1,regional,8.8,44,0.44,11,,17.6,66,In-region+Geo CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ca-west-1,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,eu-central-1,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,eu-central-2,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,eu-north-1,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,eu-south-1,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,eu-south-2,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,eu-west-1,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,eu-west-2,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,eu-west-3,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,il-central-1,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,mx-central-1,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,sa-east-1,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,us-east-1,regional,8.8,44,0.44,11,,17.6,66,In-region+Geo CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,us-east-1,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,us-east-2,regional,8.8,44,0.44,11,,17.6,66,In-region+Geo CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,us-east-2,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,us-west-1,regional,8.8,44,0.44,11,,17.6,66,In-region+Geo CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,us-west-1,global,8,40,0.4,10,,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,us-west-2,regional,8.8,44,0.44,11,,17.6,66,In-region+Geo CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,us-west-2,global,8,40,0.4,10,,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,af-south-1,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ap-east-2,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ap-northeast-1,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ap-northeast-2,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ap-northeast-3,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ap-south-1,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ap-south-2,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ap-southeast-1,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ap-southeast-2,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ap-southeast-3,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ap-southeast-4,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ap-southeast-5,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ap-southeast-6,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ap-southeast-7,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ca-central-1,regional,8.8,44,0.44,11,272000,17.6,66,In-region+Geo CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ca-central-1,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ca-west-1,regional,8.8,44,0.44,11,272000,17.6,66,In-region+Geo CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ca-west-1,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,eu-central-1,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,eu-central-2,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,eu-north-1,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,eu-south-1,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,eu-south-2,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,eu-west-1,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,eu-west-2,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,eu-west-3,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,il-central-1,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,mx-central-1,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,sa-east-1,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,us-east-1,regional,8.8,44,0.44,11,272000,17.6,66,In-region+Geo CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,us-east-1,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,us-east-2,regional,8.8,44,0.44,11,272000,17.6,66,In-region+Geo CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,us-east-2,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,us-west-1,regional,8.8,44,0.44,11,272000,17.6,66,In-region+Geo CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,us-west-1,global,8,40,0.4,10,272000,16,60,Global CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,us-west-2,regional,8.8,44,0.44,11,272000,17.6,66,In-region+Geo CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,us-west-2,global,8,40,0.4,10,272000,16,60,Global CRIS
 "Qwen3 235B A22B 2507",Qwen,ap-northeast-1,regional,0.27,1.06,,,,,,In-region
 "Qwen3 235B A22B 2507",Qwen,ap-south-1,regional,0.26,1.04,,,,,,In-region
 "Qwen3 235B A22B 2507",Qwen,ap-southeast-2,regional,0.2266,0.9064,,,,,,In-region
@@ -2218,16 +2218,6 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "Qwen3 Coder Next",Qwen,ap-southeast-2,regional,0.52,1.24,,,,,,In-region
 "Qwen3 Coder Next",Qwen,eu-west-2,regional,0.78,1.86,,,,,,In-region
 "Qwen3 Coder Next",Qwen,us-east-1,regional,0.5,1.2,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,ap-northeast-1,regional,0.168,1.44,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,ap-south-1,regional,0.168,1.44,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,ap-southeast-2,regional,0.1442,1.236,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,eu-south-1,regional,0.168,1.44,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,eu-west-1,regional,0.168,1.44,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,eu-west-2,regional,0.217,1.86,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,sa-east-1,regional,0.168,1.44,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,us-east-1,regional,0.14,1.2,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,us-east-2,regional,0.14,1.2,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,us-west-2,regional,0.14,1.2,,,,,,In-region
 "Qwen3 VL 235B A22B",Qwen,ap-northeast-1,regional,0.64,3.22,,,,,,In-region
 "Qwen3 VL 235B A22B",Qwen,ap-south-1,regional,0.62,3.13,,,,,,In-region
 "Qwen3 VL 235B A22B",Qwen,ap-southeast-2,regional,0.5459,2.7398,,,,,,In-region
@@ -2238,6 +2228,16 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "Qwen3 VL 235B A22B",Qwen,us-east-1,regional,0.53,2.66,,,,,,In-region
 "Qwen3 VL 235B A22B",Qwen,us-east-2,regional,0.53,2.66,,,,,,In-region
 "Qwen3 VL 235B A22B",Qwen,us-west-2,regional,0.53,2.66,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,ap-northeast-1,regional,0.168,1.44,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,ap-south-1,regional,0.168,1.44,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,ap-southeast-2,regional,0.1442,1.236,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,eu-south-1,regional,0.168,1.44,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,eu-west-1,regional,0.168,1.44,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,eu-west-2,regional,0.217,1.86,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,sa-east-1,regional,0.168,1.44,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,us-east-1,regional,0.14,1.2,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,us-east-2,regional,0.14,1.2,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,us-west-2,regional,0.14,1.2,,,,,,In-region
 "TwelveLabs Pegasus 1.2",TwelveLabs,af-south-1,global,,7.5,,,,,,Global CRIS
 "TwelveLabs Pegasus 1.2",TwelveLabs,ap-east-2,global,,7.5,,,,,,Global CRIS
 "TwelveLabs Pegasus 1.2",TwelveLabs,ap-northeast-1,global,,7.5,,,,,,Global CRIS
