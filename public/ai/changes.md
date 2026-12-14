@@ -1,6 +1,6 @@
 # Recent changes to the Bedrock model data
 
-New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-13.
+New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-14.
 
 ## 2026-12-12
 
@@ -70,8 +70,3 @@ New and removed models, price changes (Standard tier, input/output/cache read), 
 ### New models (2)
 - GPT-6.2 Astra (OpenAI)
 - GPT-6.2 Sol (OpenAI)
-
-## 2026-11-13
-
-### Availability changes (1 models)
-- GPT-5.4: geo regions 3 → 5
