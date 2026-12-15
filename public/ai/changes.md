@@ -1,6 +1,12 @@
 # Recent changes to the Bedrock model data
 
-New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-14.
+New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-15.
+
+## 2026-12-15
+
+### Availability changes (2 models)
+- Claude Haiku 5.5: in-region regions 1 → 2
+- Claude Sonnet 5.5: in-region regions 1 → 2
 
 ## 2026-12-12
 

@@ -505,7 +505,7 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "Claude Haiku 5.5",Anthropic,eu-south-2,global,0.1,0.5,0.01,0.125,100000,0.5,2.5,Global CRIS
 "Claude Haiku 5.5",Anthropic,eu-west-1,regional,0.11,0.55,0.011,0.1375,100000,0.55,2.75,Geo CRIS
 "Claude Haiku 5.5",Anthropic,eu-west-1,global,0.1,0.5,0.01,0.125,100000,0.5,2.5,Global CRIS
-"Claude Haiku 5.5",Anthropic,eu-west-2,regional,0.11,0.55,0.011,0.1375,100000,0.55,2.75,Geo CRIS
+"Claude Haiku 5.5",Anthropic,eu-west-2,regional,0.11,0.55,0.011,0.1375,100000,0.55,2.75,In-region+Geo CRIS
 "Claude Haiku 5.5",Anthropic,eu-west-2,global,0.1,0.5,0.01,0.125,100000,0.5,2.5,Global CRIS
 "Claude Haiku 5.5",Anthropic,eu-west-3,regional,0.11,0.55,0.011,0.1375,100000,0.55,2.75,Geo CRIS
 "Claude Haiku 5.5",Anthropic,eu-west-3,global,0.1,0.5,0.01,0.125,100000,0.5,2.5,Global CRIS
@@ -1123,7 +1123,7 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "Claude Sonnet 5.5",Anthropic,eu-south-2,global,2,10,0.1,2.5,,,,Global CRIS
 "Claude Sonnet 5.5",Anthropic,eu-west-1,regional,2.2,11,0.11,2.75,,,,Geo CRIS
 "Claude Sonnet 5.5",Anthropic,eu-west-1,global,2,10,0.1,2.5,,,,Global CRIS
-"Claude Sonnet 5.5",Anthropic,eu-west-2,regional,2.2,11,0.11,2.75,,,,Geo CRIS
+"Claude Sonnet 5.5",Anthropic,eu-west-2,regional,2.2,11,0.11,2.75,,,,In-region+Geo CRIS
 "Claude Sonnet 5.5",Anthropic,eu-west-2,global,2,10,0.1,2.5,,,,Global CRIS
 "Claude Sonnet 5.5",Anthropic,eu-west-3,regional,2.2,11,0.11,2.75,,,,Geo CRIS
 "Claude Sonnet 5.5",Anthropic,eu-west-3,global,2,10,0.1,2.5,,,,Global CRIS
