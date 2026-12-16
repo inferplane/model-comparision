@@ -1,6 +1,6 @@
 # Amazon Bedrock model comparison: ap-south-1
 
-Generated 2026-12-15 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 116 models that can be invoked from **ap-south-1** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
+Generated 2026-12-16 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 116 models that can be invoked from **ap-south-1** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
 
 ## How to read this
 
@@ -21,12 +21,12 @@ Generated 2026-12-15 from the AWS Price List, AWS Bedrock model cards, and Artif
 
 - Claude Fable 5.2 (Anthropic): Intelligence 65.0, cheapest 4:1 blended $14.40 per 1M tokens
 - OpenAI GPT-6.3 Astra (OpenAI): Intelligence 64.0, cheapest 4:1 blended $14.40 per 1M tokens
-- OpenAI GPT-6.2 Astra (OpenAI): Intelligence 62.0, cheapest 4:1 blended $30.40 per 1M tokens
+- OpenAI GPT-6.2 Astra (OpenAI): Intelligence 62.0, cheapest 4:1 blended $43.20 per 1M tokens
 - Claude Opus 5.5 (Anthropic): Intelligence 59.0, cheapest 4:1 blended $7.20 per 1M tokens
-- OpenAI GPT-6 Astra (OpenAI): Intelligence 57.0, cheapest 4:1 blended $68.00 per 1M tokens
+- OpenAI GPT-6 Astra (OpenAI): Intelligence 57.0, cheapest 4:1 blended $18.00 per 1M tokens
 - OpenAI GPT-6.2 Sol (OpenAI): Intelligence 57.0, cheapest 4:1 blended $3.60 per 1M tokens
 - Claude Sonnet 5.5 (Anthropic): Intelligence 55.0, cheapest 4:1 blended $3.60 per 1M tokens
-- OpenAI GPT-6.1 Sol (OpenAI): Intelligence 55.0, cheapest 4:1 blended $3.60 per 1M tokens
+- OpenAI GPT-6.1 Sol (OpenAI): Intelligence 55.0, cheapest 4:1 blended $13.60 per 1M tokens
 - OpenAI GPT-6.1 Terra (OpenAI): Intelligence 51.0, cheapest 4:1 blended $1.80 per 1M tokens
 - Claude Fable 5.1 (Anthropic): Intelligence 49.0, cheapest 4:1 blended $18.00 per 1M tokens
 - Kimi K3.1 (Moonshot AI): Intelligence 47.0, cheapest 4:1 blended $7.20 per 1M tokens
@@ -76,7 +76,7 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | Claude Fable 5.1 | Anthropic | anthropic.claude-fable-5-1 | no | no | no | yes | 1M | 128K | 49.0 | - | - | - | - | - | - | - | $10.00 / $50.00 | $0.25 / $12.50 | - | - |
 | Claude Fable 5.2 | Anthropic | anthropic.claude-fable-5-2 | no | no | no | yes | 1M | 128K | 65.0 | - | - | - | - | - | - | - | $8.00 / $40.00 | $0.20 / $10.00 | - | - |
 | Claude Haiku 4.5 | Anthropic | anthropic.claude-haiku-4-5 | yes | no | yes | yes | 200K | 64K | - | - | - | 81 | 2026-12-10 | - | $1.10 / $5.50 | $0.11 / $1.375 | $1.00 / $5.00 | $0.10 / $1.25 | - | - |
-| Claude Haiku 5.5 | Anthropic | anthropic.claude-haiku-5-5 | yes | no | no | yes | 1M | 128K | 37.0 | - | - | - | - | - | - | - | $0.10 / $0.50 | $0.01 / $0.125 | >100K global $0.50 / $2.50 | - |
+| Claude Haiku 5.5 | Anthropic | anthropic.claude-haiku-5-5 | yes | no | yes | yes | 1M | 128K | 37.0 | - | - | - | - | - | $0.11 / $0.55 | $0.011 / $0.1375 | $0.10 / $0.50 | $0.01 / $0.125 | >100K $0.55 / $2.75 | - |
 | Claude Instant | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 5.0 | 7.8 | - | - | 2026-11-10 | - | - | - | - | - | - | - |
 | Claude Instant (100K) | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 5.0 | 7.8 | - | - | 2026-11-10 | - | - | - | - | - | - | - |
 | Claude Mythos 5.1 | Anthropic | anthropic.claude-mythos-5-1 | yes | no | no | yes | 1M | 128K | - | - | - | - | - | - | - | - | $10.00 / $50.00 | $0.25 / $12.50 | - | - |
@@ -141,12 +141,12 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | OpenAI Daybreak Blue: GPT-6 Sol | OpenAI | openai.gpt-daybreak-blue-6-sol | no | no | no | yes | 1.05M | 128K | - | - | - | - | - | - | - | - | $2.00 / $10.00 | $0.20 / $2.50 | >? global $4.00 / $15.00 | - |
 | OpenAI Daybreak Red: GPT-6 Cyber | OpenAI | openai.gpt-6-cyber | no | no | no | yes | 1.05M | 128K | - | - | - | - | - | - | - | - | $20.00 / $100 | $2.00 / $25.00 | >? global $40.00 / $150 | - |
 | OpenAI GPT-5.6 Sol | OpenAI | openai.gpt-5.6-sol | no | no | no | yes | 1.05M | 128K | - | - | - | 121 | 2026-12-10 | - | - | - | $5.00 / $30.00 | $0.50 / $6.25 | >272K global $10.00 / $45.00 | - |
-| OpenAI GPT-6 Astra | OpenAI | openai.gpt-6-astra | no | no | no | yes | 1.05M | 128K | 57.0 | - | - | - | - | - | - | - | $10.00 / $300 | $1.00 / $75.00 | >272K global $120 / $75.00 | - |
+| OpenAI GPT-6 Astra | OpenAI | openai.gpt-6-astra | no | no | no | yes | 1.05M | 128K | 57.0 | - | - | - | - | - | - | - | $10.00 / $50.00 | $1.00 / $75.00 | >272K global $20.00 / $75.00 | - |
 | OpenAI GPT-6 Luna | OpenAI | openai.gpt-6-luna | no | no | no | yes | 1.05M | 128K | 28.0 | - | - | - | - | - | - | - | $0.10 / $0.50 | $0.01 / $0.125 | >272K global $0.20 / $0.75 | - |
 | OpenAI GPT-6 Sol | OpenAI | openai.gpt-6-sol | no | no | no | yes | 1.05M | 128K | 44.0 | - | - | - | - | - | - | - | $2.00 / $10.00 | $0.20 / $2.50 | >272K global $4.00 / $15.00 | - |
-| OpenAI GPT-6.1 Sol | OpenAI | openai.gpt-6.1-sol | no | no | no | yes | 1M | 131K | 55.0 | - | 54.2 | 63 | - | hle, scicode, outputTokensPerSecond: 2026-10-11 (https://artificialanalysis.ai/models/gpt-6-1-sol) | - | - | $2.00 / $10.00 | $0.60 / $2.50 | >272K global $24.00 / $15.00 | - |
+| OpenAI GPT-6.1 Sol | OpenAI | openai.gpt-6.1-sol | no | no | no | yes | 1M | 131K | 55.0 | - | 54.2 | 63 | - | hle, scicode, outputTokensPerSecond: 2026-10-11 (https://artificialanalysis.ai/models/gpt-6-1-sol) | - | - | $2.00 / $60.00 | $0.60 / $2.50 | >272K global $24.00 / $15.00 | - |
 | OpenAI GPT-6.1 Terra | OpenAI | openai.gpt-6.1-terra | no | no | no | yes | 1.05M | 128K | 51.0 | - | - | - | - | - | - | - | $1.00 / $5.00 | $0.05 / $1.25 | >272K global $2.00 / $7.50 | - |
-| OpenAI GPT-6.2 Astra | OpenAI | openai.gpt-6.2-astra | no | no | no | yes | 1.05M | 128K | 62.0 | - | - | - | - | - | - | - | $8.00 / $120 | $1.20 / $30.00 | >272K global $48.00 / $60.00 | - |
+| OpenAI GPT-6.2 Astra | OpenAI | openai.gpt-6.2-astra | no | no | no | yes | 1.05M | 128K | 62.0 | - | - | - | - | - | - | - | $24.00 / $120 | $1.20 / $30.00 | >272K global $48.00 / $60.00 | - |
 | OpenAI GPT-6.2 Sol | OpenAI | openai.gpt-6.2-sol | no | no | no | yes | 1.05M | 128K | 57.0 | - | - | - | - | - | - | - | $2.00 / $10.00 | $0.10 / $2.50 | >272K global $4.00 / $15.00 | - |
 | OpenAI GPT-6.3 Astra | OpenAI | openai.gpt-6.3-astra | no | yes? | yes? | yes? | 1.05M | 128K | 64.0 | - | - | - | - | - | - | - | $8.00 / $40.00 | $0.40 / $10.00 | >272K global $16.00 / $60.00 | - |
 | Qwen3 235B A22B 2507 | Qwen | qwen.qwen3-235b-a22b-2507-v1:0 | yes | yes | no | no | 256K | 8K | - | - | - | 55 | 2026-12-10 | - | $0.26 / $1.04 | - | - | - | - | - |
