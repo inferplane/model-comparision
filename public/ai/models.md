@@ -1,6 +1,6 @@
 # Amazon Bedrock model comparison: us-east-1
 
-Generated 2026-12-16 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 144 models that can be invoked from **us-east-1** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
+Generated 2026-12-17 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 133 models that can be invoked from **us-east-1** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
 
 ## How to read this
 
@@ -21,9 +21,9 @@ Generated 2026-12-16 from the AWS Price List, AWS Bedrock model cards, and Artif
 
 - Claude Fable 5.2 (Anthropic): Intelligence 65.0, cheapest 4:1 blended $14.40 per 1M tokens
 - OpenAI GPT-6.3 Astra (OpenAI): Intelligence 64.0, cheapest 4:1 blended $14.40 per 1M tokens
-- OpenAI GPT-6.2 Astra (OpenAI): Intelligence 62.0, cheapest 4:1 blended $29.92 per 1M tokens
+- OpenAI GPT-6.2 Astra (OpenAI): Intelligence 62.0, cheapest 4:1 blended $14.40 per 1M tokens
 - Claude Opus 5.5 (Anthropic): Intelligence 59.0, cheapest 4:1 blended $7.20 per 1M tokens
-- OpenAI GPT-6 Astra (OpenAI): Intelligence 57.0, cheapest 4:1 blended $58.00 per 1M tokens
+- OpenAI GPT-6 Astra (OpenAI): Intelligence 57.0, cheapest 4:1 blended $18.00 per 1M tokens
 - OpenAI GPT-6.2 Sol (OpenAI): Intelligence 57.0, cheapest 4:1 blended $3.60 per 1M tokens
 - Claude Sonnet 5.5 (Anthropic): Intelligence 55.0, cheapest 4:1 blended $3.60 per 1M tokens
 - OpenAI GPT-6.1 Sol (OpenAI): Intelligence 55.0, cheapest 4:1 blended $13.60 per 1M tokens
@@ -64,29 +64,19 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | Nova Pro Latency Optimized | Amazon | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | 125 | 2026-12-10 | - | $1.00 / $4.00 | - | - | - | - | - |
 | Nova Sonic | Amazon | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | - | - | - | $0.06 / $0.24 | - | - | - | - | - |
 | Nova Sonic 2.0 | Amazon | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | - | - | - | $0.33 / $2.75 | - | - | - | - | - |
-| Claude | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | - | - | - | $8.00 / $24.00 | - | - | - | - | - |
-| Claude (100K) | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | - | - | - | $22.04 / $65.36 | - | - | - | - | - |
 | Claude 2.0 | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 5.5 | 12.9 | - | - | 2026-11-10 | - | $8.00 / - | - | - | - | - | - |
 | Claude 2.1 | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 5.6 | 14.0 | - | - | 2026-11-10 | - | $8.00 / - | - | - | - | - | - |
-| Claude 3 Haiku | Anthropic | anthropic.claude-3-haiku-20240307-v1:0 | yes | yes | yes | no | 200K | 4K | 5.6 | - | - | - | 2026-11-10 | - | $0.25 / $1.25 | - | - | - | - | 2026-07-30 |
-| Claude 3 Opus | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 8.7 | 19.5 | - | - | 2026-11-10 | - | $15.00 / $75.00 | - | - | - | - | - |
-| Claude 3 Sonnet | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 5.9 | - | - | - | 2026-11-10 | - | $3.00 / $15.00 | - | - | - | - | - |
-| Claude 3.5 Haiku | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 8.9 | 15.9 | - | - | 2026-11-10 | - | $1.00 / $4.00 | $0.10 / $1.25 | - | - | - | - |
-| Claude 3.5 Sonnet | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 7.2 | 26.0 | - | - | 2026-11-10 | - | $3.00 / $15.00 | - | - | - | - | - |
-| Claude 3.5 Sonnet v2 | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 7.9 | 30.2 | - | - | 2026-11-10 | - | $3.00 / $15.00 | $0.30 / $3.75 | - | - | - | - |
-| Claude 3.7 Sonnet | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 15.3 | - | - | - | 2026-11-10 | - | $3.00 / $15.00 | $0.30 / $3.75 | - | - | - | - |
+| Claude 3 Haiku | Anthropic | anthropic.claude-3-haiku-20240307-v1:0 | yes | yes | yes | no | 200K | 4K | 5.6 | - | - | - | 2026-11-10 | - | $0.25 / - | - | - | - | - | 2026-07-30 |
+| Claude 3 Sonnet | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 5.9 | - | - | - | 2026-11-10 | - | $3.00 / - | - | - | - | - | - |
 | Claude Fable 5 | Anthropic | anthropic.claude-fable-5 | no | yes (mantle endpoint only) | yes | yes | 1M | 128K | - | - | - | 65 | 2026-12-10 | - | $11.00 / $55.00 | $1.10 / $13.75 | $10.00 / $50.00 | $1.00 / $12.50 | - | - |
 | Claude Fable 5.1 | Anthropic | anthropic.claude-fable-5-1 | no | no | yes | yes | 1M | 128K | 49.0 | - | - | - | - | - | $11.00 / $55.00 | $0.275 / $13.75 | $10.00 / $50.00 | $0.25 / $12.50 | - | - |
 | Claude Fable 5.2 | Anthropic | anthropic.claude-fable-5-2 | no | no | yes | yes | 1M | 128K | 65.0 | - | - | - | - | - | $8.80 / $44.00 | $0.22 / $11.00 | $8.00 / $40.00 | $0.20 / $10.00 | - | - |
 | Claude Haiku 4.5 | Anthropic | anthropic.claude-haiku-4-5 | yes | yes (mantle endpoint only) | yes | yes | 200K | 64K | - | - | - | 81 | 2026-12-10 | - | $1.10 / $5.50 | $0.11 / $1.375 | $1.00 / $5.00 | $0.10 / $1.25 | - | - |
 | Claude Haiku 5.5 | Anthropic | anthropic.claude-haiku-5-5 | yes | no | yes | yes | 1M | 128K | 37.0 | - | - | - | - | - | $0.11 / $0.55 | $0.011 / $0.1375 | $0.10 / $0.50 | $0.01 / $0.125 | >100K $0.55 / $2.75 | - |
-| Claude Instant | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 5.0 | 7.8 | - | - | 2026-11-10 | - | $0.80 / $2.40 | - | - | - | - | - |
-| Claude Instant (100K) | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 5.0 | 7.8 | - | - | 2026-11-10 | - | $3.26 / $11.02 | - | - | - | - | - |
+| Claude Instant | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 5.0 | 7.8 | - | - | 2026-11-10 | - | $0.80 / - | - | - | - | - | - |
 | Claude Mythos 5 | Anthropic | anthropic.claude-mythos-5 | yes | yes (mantle endpoint only) | no | no | 1M | 128K | - | - | - | - | - | - | $11.00 / $55.00 | $1.10 / $13.75 | - | - | - | - |
 | Claude Mythos 5.1 | Anthropic | anthropic.claude-mythos-5-1 | yes | no | yes | yes | 1M | 128K | - | - | - | - | - | - | $11.00 / $55.00 | $0.275 / $13.75 | $10.00 / $50.00 | $0.25 / $12.50 | - | - |
 | Claude Mythos 5.2 | Anthropic | anthropic.claude-mythos-5-2 | yes | no | yes | yes | 1M | 128K | - | - | - | - | - | - | $8.80 / $44.00 | $0.22 / $11.00 | $8.00 / $40.00 | $0.20 / $10.00 | - | - |
-| Claude Mythos Preview | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | - | - | - | $27.50 / $138 | $2.75 / $34.38 | - | - | - | - |
-| Claude Opus 4 | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 16.6 | - | - | - | 2026-11-10 | - | $15.00 / $75.00 | $1.50 / $18.75 | - | - | - | - |
 | Claude Opus 4.1 | Anthropic | anthropic.claude-opus-4-1-20250805-v1:0 | yes | no | yes | no | 200K | 32K | 18.6 | - | - | - | 2026-11-10 | - | $15.00 / $75.00 | $1.50 / $18.75 | - | - | - | 2027-01-08 |
 | Claude Opus 4.5 | Anthropic | anthropic.claude-opus-4-5-20251101-v1:0 | yes | no | yes | yes | 200K | 64K | - | - | - | 47 | 2026-12-10 | - | $5.50 / $27.50 | $0.55 / $6.875 | $5.00 / $25.00 | $0.50 / $6.25 | - | 2027-05-23 |
 | Claude Opus 4.6 | Anthropic | anthropic.claude-opus-4-6-v1 | yes | no | yes | yes | 1M | 128K | - | - | - | 37 | 2026-12-10 | - | $5.50 / $27.50 | $0.55 / $6.875 | $5.00 / $25.00 | $0.50 / $6.25 | - | - |
@@ -94,7 +84,6 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | Claude Opus 4.8 | Anthropic | anthropic.claude-opus-4-8 | yes | yes (mantle endpoint only) | yes | yes | 1M | 128K | - | - | - | 55 | 2026-12-10 | - | $5.50 / $27.50 | $0.55 / $6.875 | $5.00 / $25.00 | $0.50 / $6.25 | - | - |
 | Claude Opus 5 | Anthropic | anthropic.claude-opus-5 | yes | yes (mantle endpoint only) | yes | yes | 1M | 128K | 44.0 | - | 56.4 | 81 | - | gpqa, hle, scicode, outputTokensPerSecond, timeToFirstTokenSeconds: 2026-11-10 (https://artificialanalysis.ai/models/claude-opus-5) | $5.50 / $27.50 | $0.55 / $6.875 | $5.00 / $25.00 | $0.50 / $6.25 | - | - |
 | Claude Opus 5.5 | Anthropic | anthropic.claude-opus-5-5 | yes | yes (mantle endpoint only) | yes | yes | 1M | 128K | 59.0 | - | - | - | - | - | $4.40 / $22.00 | $0.22 / $5.50 | $4.00 / $20.00 | $0.20 / $5.00 | - | - |
-| Claude Sonnet 4 | Anthropic | anthropic.claude-sonnet-4-20250514-v1:0 | yes | no | yes | yes | 200K | 64K | 16.6 | - | - | - | 2026-11-10 | - | $3.00 / $15.00 | $0.30 / $3.75 | $3.00 / $15.00 | $0.30 / $3.75 | - | 2026-10-14 |
 | Claude Sonnet 4.5 | Anthropic | anthropic.claude-sonnet-4-5-20250929-v1:0 | yes | no | yes | yes | 200K | 64K | - | - | - | 59 | 2026-12-10 | - | $3.30 / $16.50 | $0.33 / $4.125 | $3.00 / $15.00 | $0.30 / $3.75 | - | 2027-04-08 |
 | Claude Sonnet 4.6 | Anthropic | anthropic.claude-sonnet-4-6 | yes | no | yes | yes | 1M | 64K | - | - | - | 42 | 2026-12-10 | - | $3.30 / $16.50 | $0.33 / $4.125 | $3.00 / $15.00 | $0.30 / $3.75 | - | - |
 | Claude Sonnet 5 | Anthropic | anthropic.claude-sonnet-5 | yes | yes (mantle endpoint only) | yes | yes | 1M | 128K | - | - | - | 77 | 2026-12-10 | - | $2.20 / $11.00 | $0.22 / $2.75 | $2.00 / $10.00 | $0.20 / $2.50 | - | - |
@@ -166,12 +155,12 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | OpenAI Daybreak Red: GPT-6 Cyber | OpenAI | openai.gpt-6-cyber | no | yes (mantle endpoint only) | yes | yes | 1.05M | 128K | - | - | - | - | - | - | $22.00 / $110 | $2.20 / $27.50 | $20.00 / $100 | $2.00 / $25.00 | >? $44.00 / $165 | - |
 | OpenAI GPT-5.5 | OpenAI | openai.gpt-5.5 | no | yes (mantle endpoint only) | yes | yes | 1.05M | 128K | - | - | - | 74 | 2026-12-10 | - | $5.50 / $33.00 | - | - | - | >272K $1.10 / $49.50 | - |
 | OpenAI GPT-5.6 Sol | OpenAI | openai.gpt-5.6-sol | no | yes (mantle endpoint only) | yes | yes | 1.05M | 128K | - | - | - | 121 | 2026-12-10 | - | $5.50 / $33.00 | $0.55 / $6.875 | $5.00 / $30.00 | $0.50 / $6.25 | >272K $11.00 / $49.50 | - |
-| OpenAI GPT-6 Astra | OpenAI | openai.gpt-6-astra | no | yes (mantle endpoint only) | yes | yes | 1.05M | 128K | 57.0 | - | - | - | - | - | $11.00 / $330 | $1.10 / $13.75 | $60.00 / $50.00 | $1.00 / $12.50 | >272K $132 / $495 | - |
+| OpenAI GPT-6 Astra | OpenAI | openai.gpt-6-astra | no | yes (mantle endpoint only) | yes | yes | 1.05M | 128K | 57.0 | - | - | - | - | - | $11.00 / $330 | $6.60 / $13.75 | $10.00 / $50.00 | $1.00 / $12.50 | >272K $132 / $495 | - |
 | OpenAI GPT-6 Luna | OpenAI | openai.gpt-6-luna | no | yes (mantle endpoint only) | yes | yes | 1.05M | 128K | 28.0 | - | - | - | - | - | $0.11 / $0.55 | $0.011 / $0.1375 | $0.10 / $0.50 | $0.01 / $0.125 | >272K $0.22 / $0.825 | - |
 | OpenAI GPT-6 Sol | OpenAI | openai.gpt-6-sol | no | yes (mantle endpoint only) | yes | yes | 1.05M | 128K | 44.0 | - | - | - | - | - | $2.20 / $11.00 | $0.22 / $2.75 | $2.00 / $10.00 | $0.20 / $2.50 | >272K $4.40 / $16.50 | - |
-| OpenAI GPT-6.1 Sol | OpenAI | openai.gpt-6.1-sol | no | yes (mantle endpoint only) | yes | yes | 1M | 131K | 55.0 | - | 54.2 | 63 | - | hle, scicode, outputTokensPerSecond: 2026-10-11 (https://artificialanalysis.ai/models/gpt-6-1-sol) | $13.20 / $66.00 | $0.66 / $2.75 | $2.00 / $60.00 | $0.60 / $15.00 | >272K $26.40 / $99.00 | - |
+| OpenAI GPT-6.1 Sol | OpenAI | openai.gpt-6.1-sol | no | yes (mantle endpoint only) | yes | yes | 1M | 131K | 55.0 | - | 54.2 | 63 | - | hle, scicode, outputTokensPerSecond: 2026-10-11 (https://artificialanalysis.ai/models/gpt-6-1-sol) | $13.20 / $66.00 | $0.66 / $2.75 | $2.00 / $60.00 | $0.60 / $15.00 | >272K $4.40 / $99.00 | - |
 | OpenAI GPT-6.1 Terra | OpenAI | openai.gpt-6.1-terra | no | yes (mantle endpoint only) | yes | yes | 1.05M | 128K | 51.0 | - | - | - | - | - | $1.10 / $5.50 | $0.055 / $1.375 | $1.00 / $5.00 | $0.05 / $1.25 | >272K $2.20 / $8.25 | - |
-| OpenAI GPT-6.2 Astra | OpenAI | openai.gpt-6.2-astra | no | yes (mantle endpoint only) | yes | yes | 1.05M | 128K | 62.0 | - | - | - | - | - | $26.40 / $44.00 | $1.32 / $33.00 | $24.00 / $120 | $1.20 / $30.00 | >272K $17.60 / $66.00 | - |
+| OpenAI GPT-6.2 Astra | OpenAI | openai.gpt-6.2-astra | no | yes (mantle endpoint only) | yes | yes | 1.05M | 128K | 62.0 | - | - | - | - | - | $26.40 / $44.00 | $1.32 / $11.00 | $8.00 / $40.00 | $1.20 / $10.00 | >272K $17.60 / $66.00 | - |
 | OpenAI GPT-6.2 Sol | OpenAI | openai.gpt-6.2-sol | no | yes (mantle endpoint only) | yes | yes | 1.05M | 128K | 57.0 | - | - | - | - | - | $2.20 / $11.00 | $0.11 / $2.75 | $2.00 / $10.00 | $0.10 / $2.50 | >272K $4.40 / $16.50 | - |
 | OpenAI GPT-6.3 Astra | OpenAI | openai.gpt-6.3-astra | no | yes? | yes? | yes? | 1.05M | 128K | 64.0 | - | - | - | - | - | $8.80 / $44.00 | $0.44 / $11.00 | $8.00 / $40.00 | $0.40 / $10.00 | >272K $17.60 / $66.00 | - |
 | Qwen3 32B | Qwen | qwen.qwen3-32b-v1:0 | yes | yes | no | no | 32K | 8K | - | - | - | 28 | 2026-12-10 | - | $0.15 / $0.60 | - | - | - | - | - |

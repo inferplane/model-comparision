@@ -1,6 +1,6 @@
 # Amazon Bedrock model comparison: sa-west-1
 
-Generated 2026-12-16 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 36 models that can be invoked from **sa-west-1** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
+Generated 2026-12-17 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 26 models that can be invoked from **sa-west-1** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
 
 ## How to read this
 
@@ -20,17 +20,15 @@ Generated 2026-12-16 from the AWS Price List, AWS Bedrock model cards, and Artif
 ## Highest Intelligence Index available in sa-west-1
 
 - OpenAI GPT-6.3 Astra (OpenAI): Intelligence 64.0, cheapest 4:1 blended - per 1M tokens
-- Claude Opus 4 (Anthropic): Intelligence 16.6, cheapest 4:1 blended - per 1M tokens
-- Claude 3.7 Sonnet (Anthropic): Intelligence 15.3, cheapest 4:1 blended - per 1M tokens
-- Claude 3.5 Haiku (Anthropic): Intelligence 8.9, cheapest 4:1 blended - per 1M tokens
-- Claude 3 Opus (Anthropic): Intelligence 8.7, cheapest 4:1 blended - per 1M tokens
 - Nova 2.0 Omni (Amazon): Intelligence 8.2, cheapest 4:1 blended - per 1M tokens
-- Claude 3.5 Sonnet v2 (Anthropic): Intelligence 7.9, cheapest 4:1 blended - per 1M tokens
 - Llama 3.1 405B Latency Optimized (Meta): Intelligence 7.3, cheapest 4:1 blended - per 1M tokens
-- Claude 3.5 Sonnet (Anthropic): Intelligence 7.2, cheapest 4:1 blended - per 1M tokens
 - Mistral Large 2407 (Mistral): Intelligence 6.8, cheapest 4:1 blended - per 1M tokens
 - Claude 3 Sonnet (Anthropic): Intelligence 5.9, cheapest 4:1 blended - per 1M tokens
 - Claude 2.1 (Anthropic): Intelligence 5.6, cheapest 4:1 blended - per 1M tokens
+- Claude 2.0 (Anthropic): Intelligence 5.5, cheapest 4:1 blended - per 1M tokens
+- Meta Llama 2 Chat 13B (Meta): Intelligence 5.3, cheapest 4:1 blended - per 1M tokens
+- Meta Llama 2 Chat 70B (Meta): Intelligence 5.3, cheapest 4:1 blended - per 1M tokens
+- Claude Instant (Anthropic): Intelligence 5.0, cheapest 4:1 blended - per 1M tokens
 
 ## Cost/performance frontier in sa-west-1
 
@@ -51,20 +49,10 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | Nova Pro Latency Optimized | Amazon | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | 125 | 2026-12-10 | - | - | - | - | - | - | - |
 | Nova Sonic | Amazon | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | - | - | - | - | - | - | - | - | - |
 | Nova Sonic 2.0 | Amazon | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | - | - | - | - | - | - | - | - | - |
-| Claude | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | - | - | - | - | - | - | - | - | - |
-| Claude (100K) | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | - | - | - | - | - | - | - | - | - |
 | Claude 2.0 | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 5.5 | 12.9 | - | - | 2026-11-10 | - | - | - | - | - | - | - |
 | Claude 2.1 | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 5.6 | 14.0 | - | - | 2026-11-10 | - | - | - | - | - | - | - |
-| Claude 3 Opus | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 8.7 | 19.5 | - | - | 2026-11-10 | - | - | - | - | - | - | - |
 | Claude 3 Sonnet | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 5.9 | - | - | - | 2026-11-10 | - | - | - | - | - | - | - |
-| Claude 3.5 Haiku | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 8.9 | 15.9 | - | - | 2026-11-10 | - | - | - | - | - | - | - |
-| Claude 3.5 Sonnet | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 7.2 | 26.0 | - | - | 2026-11-10 | - | - | - | - | - | - | - |
-| Claude 3.5 Sonnet v2 | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 7.9 | 30.2 | - | - | 2026-11-10 | - | - | - | - | - | - | - |
-| Claude 3.7 Sonnet | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 15.3 | - | - | - | 2026-11-10 | - | - | - | - | - | - | - |
 | Claude Instant | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 5.0 | 7.8 | - | - | 2026-11-10 | - | - | - | - | - | - | - |
-| Claude Instant (100K) | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 5.0 | 7.8 | - | - | 2026-11-10 | - | - | - | - | - | - | - |
-| Claude Mythos Preview | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | - | - | - | - | - | - | - | - | - |
-| Claude Opus 4 | Anthropic | - | yes | yes? | yes? | no | 미확인 | 미확인 | 16.6 | - | - | - | 2026-11-10 | - | - | - | - | - | - | - |
 | Cohere Embed 3 Model - English | Cohere | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | - | - | - | - | - | - | - | - | - |
 | Cohere Embed 4 Model | Cohere | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | - | - | - | - | - | - | - | - | - |
 | Cohere Embed Model 3 - Multilingual | Cohere | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | - | - | - | - | - | - | - | - | - |

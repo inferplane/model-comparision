@@ -1,6 +1,26 @@
 # Recent changes to the Bedrock model data
 
-New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-16.
+New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-17.
+
+## 2026-12-17
+
+### Removed models (11)
+- Claude (Anthropic)
+- Claude (100K) (Anthropic)
+- Claude 3 Opus (Anthropic)
+- Claude 3.5 Haiku (Anthropic)
+- Claude 3.5 Sonnet (Anthropic)
+- Claude 3.5 Sonnet v2 (Anthropic)
+- Claude 3.7 Sonnet (Anthropic)
+- Claude Instant (100K) (Anthropic)
+- Claude Mythos Preview (Anthropic)
+- Claude Opus 4 (Anthropic)
+- Claude Sonnet 4 (Anthropic)
+
+### Price changes (3 models)
+- OpenAI GPT-6 Astra: us-east-1 regional cacheRead $1.1 → $6.6 (+5 more prices)
+- OpenAI GPT-6.1 Sol: us-west-2 global cacheRead $0.1 → $0.6 (+1 more prices)
+- OpenAI GPT-6.2 Astra: us-east-1 global input $24 → $8 (+5 more prices)
 
 ## 2026-12-16
 
