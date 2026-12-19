@@ -775,6 +775,7 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "Claude Opus 5.5",Anthropic,ap-east-2,global,4,20,0.2,5,,,,Global CRIS
 "Claude Opus 5.5",Anthropic,ap-northeast-1,regional,4.4,22,0.22,5.5,,,,Geo CRIS
 "Claude Opus 5.5",Anthropic,ap-northeast-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.5",Anthropic,ap-northeast-2,regional,4.4,22,0.22,5.5,,,,In-region
 "Claude Opus 5.5",Anthropic,ap-northeast-2,global,4,20,0.2,5,,,,Global CRIS
 "Claude Opus 5.5",Anthropic,ap-northeast-3,regional,4.4,22,0.22,5.5,,,,Geo CRIS
 "Claude Opus 5.5",Anthropic,ap-northeast-3,global,4,20,0.2,5,,,,Global CRIS

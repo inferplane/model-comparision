@@ -1,6 +1,11 @@
 # Recent changes to the Bedrock model data
 
-New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-18.
+New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-19.
+
+## 2026-12-19
+
+### Availability changes (1 models)
+- Claude Opus 5.5: in-region regions 4 → 5
 
 ## 2026-12-17
 
@@ -100,9 +105,3 @@ New and removed models, price changes (Standard tier, input/output/cache read), 
 - OpenAI GPT-5.5: ca-west-1 regional input $5.5 → $0.55
 - OpenAI GPT-6.1 Sol: us-east-1 regional input $2.2 → $13.2 (+61 more prices)
 - OpenAI GPT-6.2 Astra: us-east-1 regional input $8.8 → $26.4 (+51 more prices)
-
-## 2026-11-18
-
-### New models (2)
-- GPT-6.2 Astra (OpenAI)
-- GPT-6.2 Sol (OpenAI)
