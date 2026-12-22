@@ -1,6 +1,6 @@
 # Amazon Bedrock model comparison: us-west-2
 
-Generated 2026-12-21 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 131 models that can be invoked from **us-west-2** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
+Generated 2026-12-22 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 134 models that can be invoked from **us-west-2** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
 
 ## How to read this
 
@@ -19,9 +19,11 @@ Generated 2026-12-21 from the AWS Price List, AWS Bedrock model cards, and Artif
 
 ## Highest Intelligence Index available in us-west-2
 
+- Claude Opus 5.6 (Anthropic): Intelligence 65.0, cheapest 4:1 blended $7.20 per 1M tokens
 - Claude Fable 5.2 (Anthropic): Intelligence 62.0, cheapest 4:1 blended $14.40 per 1M tokens
 - OpenAI GPT-6.2 Astra (OpenAI): Intelligence 62.0, cheapest 4:1 blended $15.84 per 1M tokens
 - OpenAI GPT-6.3 Astra (OpenAI): Intelligence 61.0, cheapest 4:1 blended $14.40 per 1M tokens
+- Claude Sonnet 5.6 (Anthropic): Intelligence 59.0, cheapest 4:1 blended $3.60 per 1M tokens
 - OpenAI GPT-6 Astra (OpenAI): Intelligence 57.0, cheapest 4:1 blended $18.00 per 1M tokens
 - Claude Opus 5.5 (Anthropic): Intelligence 55.0, cheapest 4:1 blended $7.20 per 1M tokens
 - OpenAI GPT-6.1 Sol (OpenAI): Intelligence 55.0, cheapest 4:1 blended $11.60 per 1M tokens
@@ -29,8 +31,6 @@ Generated 2026-12-21 from the AWS Price List, AWS Bedrock model cards, and Artif
 - Claude Sonnet 5.5 (Anthropic): Intelligence 52.0, cheapest 4:1 blended $3.60 per 1M tokens
 - Claude Fable 5.1 (Anthropic): Intelligence 49.0, cheapest 4:1 blended $18.00 per 1M tokens
 - OpenAI GPT-6.1 Terra (OpenAI): Intelligence 47.0, cheapest 4:1 blended $1.80 per 1M tokens
-- Claude Opus 5 (Anthropic): Intelligence 44.0, cheapest 4:1 blended $9.00 per 1M tokens
-- OpenAI GPT-6 Sol (OpenAI): Intelligence 44.0, cheapest 4:1 blended $3.60 per 1M tokens
 
 ## Cost/performance frontier in us-west-2
 
@@ -39,9 +39,8 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 - Gemma 4 E2B (Google): Intelligence 7.8, cheapest 4:1 blended $0.048 per 1M tokens
 - Claude Haiku 5.5 (Anthropic): Intelligence 34.0, cheapest 4:1 blended $0.18 per 1M tokens
 - OpenAI GPT-6.1 Terra (OpenAI): Intelligence 47.0, cheapest 4:1 blended $1.80 per 1M tokens
-- OpenAI GPT-6.2 Sol (OpenAI): Intelligence 54.0, cheapest 4:1 blended $3.60 per 1M tokens
-- Claude Opus 5.5 (Anthropic): Intelligence 55.0, cheapest 4:1 blended $7.20 per 1M tokens
-- Claude Fable 5.2 (Anthropic): Intelligence 62.0, cheapest 4:1 blended $14.40 per 1M tokens
+- Claude Sonnet 5.6 (Anthropic): Intelligence 59.0, cheapest 4:1 blended $3.60 per 1M tokens
+- Claude Opus 5.6 (Anthropic): Intelligence 65.0, cheapest 4:1 blended $7.20 per 1M tokens
 
 ## All models
 
@@ -81,10 +80,12 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | Claude Opus 4.8 | Anthropic | anthropic.claude-opus-4-8 | yes | no | yes | yes | 1M | 128K | - | - | - | 55 | 2026-12-10 | - | $5.50 / $27.50 | $0.55 / $6.875 | $5.00 / $25.00 | $0.50 / $6.25 | - | - |
 | Claude Opus 5 | Anthropic | anthropic.claude-opus-5 | yes | no | yes | yes | 1M | 128K | 44.0 | - | 56.4 | 81 | 2026-12-18 | gpqa, hle, scicode, outputTokensPerSecond, timeToFirstTokenSeconds: 2026-11-10 (https://artificialanalysis.ai/models/claude-opus-5) | $5.50 / $27.50 | $0.55 / $6.875 | $5.00 / $25.00 | $0.50 / $6.25 | - | - |
 | Claude Opus 5.5 | Anthropic | anthropic.claude-opus-5-5 | yes | no | yes | yes | 1M | 128K | 55.0 | - | - | - | - | - | $4.40 / $22.00 | $0.22 / $5.50 | $4.00 / $20.00 | $0.20 / $5.00 | - | - |
+| Claude Opus 5.6 | Anthropic | anthropic.claude-opus-5-6 | yes | no | yes | yes | 1M | 128K | 65.0 | - | - | - | - | - | $4.40 / $22.00 | $0.22 / $5.50 | $4.00 / $20.00 | $0.20 / $5.00 | - | - |
 | Claude Sonnet 4.5 | Anthropic | anthropic.claude-sonnet-4-5-20250929-v1:0 | yes | no | yes | yes | 200K | 64K | - | - | - | 59 | 2026-12-10 | - | $3.30 / $16.50 | $0.33 / $4.125 | $3.00 / $15.00 | $0.30 / $3.75 | - | 2027-04-08 |
 | Claude Sonnet 4.6 | Anthropic | anthropic.claude-sonnet-4-6 | yes | no | yes | yes | 1M | 64K | - | - | - | 42 | 2026-12-10 | - | $3.30 / $16.50 | $0.33 / $4.125 | $3.00 / $15.00 | $0.30 / $3.75 | - | - |
 | Claude Sonnet 5 | Anthropic | anthropic.claude-sonnet-5 | yes | no | yes | yes | 1M | 128K | - | - | - | 77 | 2026-12-10 | - | $2.20 / $11.00 | $0.22 / $2.75 | $2.00 / $10.00 | $0.20 / $2.50 | - | - |
 | Claude Sonnet 5.5 | Anthropic | anthropic.claude-sonnet-5-5 | yes | no | yes | yes | 1M | 128K | 52.0 | - | - | - | - | - | $2.20 / $11.00 | $0.11 / $2.75 | $2.00 / $10.00 | $0.10 / $2.50 | - | - |
+| Claude Sonnet 5.6 | Anthropic | anthropic.claude-sonnet-5-6 | yes | no | yes | yes | 1M | 128K | 59.0 | - | - | - | - | - | $2.20 / $11.00 | $0.11 / $2.75 | $2.00 / $10.00 | $0.10 / $2.50 | - | - |
 | Cohere Command R | Cohere | cohere.command-r-v1:0 | yes | yes | no | no | 128K | 4K | - | - | - | - | - | - | $0.50 / $1.50 | - | - | - | - | 2026-08-19 |
 | Cohere Command R+ | Cohere | cohere.command-r-plus-v1:0 | yes | yes | no | no | 128K | 4K | 5.3 | - | - | - | 2026-11-10 | - | $3.00 / $15.00 | - | - | - | - | 2026-08-19 |
 | Cohere Embed 3 Model - English | Cohere | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | - | - | - | $0.10 / - | - | - | - | - | - |
@@ -135,12 +136,13 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | Voxtral Small 1.0 | Mistral | mistral.voxtral-small-24b-2507 | yes | yes | no | no | 32K | 8K | - | - | - | - | - | - | $0.10 / $0.30 | - | - | - | - | March 30, 2027 |
 | Kimi K2 Thinking | Moonshot AI | moonshot.kimi-k2-thinking | yes | yes | no | no | 256K | 16K | - | - | - | 123 | 2026-12-10 | - | $0.60 / $2.50 | - | - | - | - | March 30, 2027 |
 | Kimi K2.5 | Moonshot AI | moonshotai.kimi-k2.5 | yes | yes | no | no | 256K | 16K | - | - | - | 68 | 2026-12-10 | - | $0.60 / $3.00 | - | - | - | - | April 25, 2027 |
-| Kimi K3 | Moonshot AI | moonshotai.kimi-k3 | yes | no | yes | yes | 1M | 128K | - | - | - | 57 | 2026-12-10 | - | $3.30 / $16.50 | $0.33 / $4.125 | $3.00 / $15.00 | $0.30 / $3.75 | - | - |
+| Kimi K3 | Moonshot AI | moonshotai.kimi-k3 | yes | no | yes | yes | 1M | 128K | - | - | - | 57 | 2026-12-10 | - | $3.30 / $16.50 | $0.33 / $4.125 | $3.00 / $15.00 | $0.30 / $3.75 | - | January 30, 2027 |
 | Kimi K3.1 [price: manual] | Moonshot AI | moonshotai.kimi-k3.1 | yes | no | yes | yes | 1M | 1.05M | 43.0 | - | - | - | - | - | $4.40 / $22.00 | $0.22 / $5.50 | $4.00 / $20.00 | $0.20 / $5.00 | - | - |
 | Nemotron Nano 3 30B | NVIDIA | nvidia.nemotron-nano-3-30b | yes | yes | no | no | 256K | 8K | - | - | - | 314 | 2026-12-10 | - | $0.06 / $0.24 | - | - | - | - | - |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | nvidia.nemotron-super-3-120b | yes | yes | no | no | 256K | 32K | - | - | - | 219 | 2026-12-10 | - | $0.15 / $0.65 | - | - | - | - | - |
 | NVIDIA Nemotron Nano 2 | NVIDIA | nvidia.nemotron-nano-9b-v2 | yes | yes | no | no | 128K | 8K | - | - | - | - | - | - | $0.06 / $0.23 | - | - | - | - | March 30, 2027 |
 | NVIDIA Nemotron Nano 2 VL | NVIDIA | nvidia.nemotron-nano-12b-v2 | yes | yes | no | no | 128K | 8K | 7.5 | - | - | - | 2026-11-10 | - | $0.20 / $0.60 | - | - | - | - | March 30, 2027 |
+| Daybreak Red: GPT-6.2 Cyber [price: model card] | OpenAI | openai.gpt-6.2-cyber | no | no | yes | yes | 1.05M | 128K | - | - | - | - | - | - | $44.00 / $220 | $2.20 / $55.00 | $40.00 / $200 | $2.00 / $50.00 | >272K $88.00 / $330 | - |
 | GPT OSS Safeguard 120B | OpenAI | openai.gpt-oss-safeguard-120b | yes | yes | no | no | 128K | 16K | - | - | - | - | - | - | $0.15 / $0.60 | - | - | - | - | - |
 | GPT OSS Safeguard 20B | OpenAI | openai.gpt-oss-safeguard-20b | yes | yes | no | no | 128K | 16K | - | - | - | - | - | - | $0.07 / $0.20 | - | - | - | - | - |
 | GPT-5.4 | OpenAI | openai.gpt-5.4 | no | yes (mantle endpoint only) | yes | yes | 1.05M | 128K | - | - | - | 89 | 2026-12-10 | - | $2.75 / $16.50 | $0.275 / - | - | - | >272K $5.50 / $24.75 | - |
@@ -159,13 +161,13 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | OpenAI GPT-6.1 Terra | OpenAI | openai.gpt-6.1-terra | no | no | yes | yes | 1.05M | 128K | 47.0 | - | - | - | - | - | $1.10 / $5.50 | $0.055 / $1.375 | $1.00 / $5.00 | $0.05 / $1.25 | >272K $2.20 / $8.25 | - |
 | OpenAI GPT-6.2 Astra | OpenAI | openai.gpt-6.2-astra | no | no | yes | yes | 1.05M | 128K | 62.0 | - | - | - | 2026-12-18 | - | $8.80 / $44.00 | $1.32 / $11.00 | $24.00 / $40.00 | $1.20 / $10.00 | >272K $17.60 / $66.00 | - |
 | OpenAI GPT-6.2 Sol | OpenAI | openai.gpt-6.2-sol | no | no | yes | yes | 1.05M | 128K | 54.0 | - | - | - | - | - | $2.20 / $11.00 | $0.11 / $2.75 | $2.00 / $10.00 | $0.10 / $2.50 | >272K $4.40 / $16.50 | - |
-| OpenAI GPT-6.3 Astra | OpenAI | openai.gpt-6.3-astra | no | yes? | yes? | yes? | 1.05M | 128K | 61.0 | - | - | - | - | - | $8.80 / $44.00 | $0.44 / $11.00 | $8.00 / $40.00 | $0.40 / $10.00 | >272K $17.60 / $66.00 | - |
+| OpenAI GPT-6.3 Astra | OpenAI | openai.gpt-6.3-astra | no | no | yes | yes | 1.05M | 130K | 61.0 | - | - | - | - | - | $8.80 / $44.00 | $0.44 / $11.00 | $8.00 / $40.00 | $0.40 / $10.00 | >272K $17.60 / $66.00 | - |
 | Qwen3 235B A22B 2507 | Qwen | qwen.qwen3-235b-a22b-2507-v1:0 | yes | yes | no | no | 256K | 8K | - | - | - | 55 | 2026-12-10 | - | $0.22 / $0.88 | - | - | - | - | - |
 | Qwen3 32B | Qwen | qwen.qwen3-32b-v1:0 | yes | yes | no | no | 32K | 8K | - | - | - | 28 | 2026-12-10 | - | $0.15 / $0.60 | - | - | - | - | - |
 | Qwen3 Coder 30B A3B | Qwen | qwen.qwen3-coder-30b-a3b-v1:0 | yes | yes | no | no | 256K | 16K | - | - | - | 215 | 2026-12-10 | - | $0.15 / $0.60 | - | - | - | - | March 30, 2027 |
 | Qwen3 Coder 480B A35B | Qwen | qwen.qwen3-coder-480b-a35b-v1:0 | yes | yes | no | no | 256K | 16K | - | - | - | 103 | 2026-12-10 | - | $0.45 / $1.80 | - | - | - | - | March 30, 2027 |
+| Qwen3 Next 80B A3B | Qwen | qwen.qwen3-next-80b-a3b | yes | yes | no | no | 256K | 8K | - | - | - | 171 | 2026-12-10 | - | $0.14 / $1.20 | - | - | - | - | - |
 | Qwen3 VL 235B A22B | Qwen | qwen.qwen3-vl-235b-a22b | yes | yes | no | no | 256K | 8K | 13.4 | - | - | - | 2026-11-10 | - | $0.53 / $2.66 | - | - | - | - | - |
-| qwen3-next-80b-a3b | Qwen | qwen.qwen3-next-80b-a3b | yes | yes | no | no | 256K | 8K | - | - | - | 171 | 2026-12-10 | - | $0.14 / $1.20 | - | - | - | - | - |
 | TwelveLabs Pegasus 1.2 | TwelveLabs | - | yes | yes? | yes? | yes? | 미확인 | 미확인 | - | - | - | - | - | - | - / $7.50 | - | - | - | - | - |
 | TwelveLabs Pegasus 1.5 | TwelveLabs | - | yes | yes? | yes? | yes? | 미확인 | 미확인 | - | - | - | - | - | - | - / $7.50 | - | - / $7.50 | - | - | - |
 | Palmyra X4 | Writer | writer.palmyra-x4-v1:0 | yes | no | yes | no | 128K | 8K | - | - | - | - | - | - | $2.50 / $10.00 | - | - | - | - | March 9, 2027 |
@@ -177,4 +179,4 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | GLM 4.7 | Z AI | zai.glm-4.7 | yes | yes | no | no | 203K | 128K | - | - | - | 77 | 2026-12-10 | - | $0.60 / $2.20 | - | - | - | - | March 30, 2027 |
 | GLM 4.7 Flash | Z AI | zai.glm-4.7-flash | yes | yes | no | no | 203K | 128K | - | - | - | 78 | 2026-12-10 | - | $0.07 / $0.40 | - | - | - | - | March 30, 2027 |
 | GLM 5 | Z AI | zai.glm-5 | yes | yes | no | no | 200K | 128K | - | - | - | 76 | 2026-12-10 | - | $1.00 / $3.20 | - | - | - | - | April 25, 2027 |
-| GLM 5.3 [price: manual] | Z AI | zai.glm-5.3 | yes | no | yes | yes | 1M | 128K | 32.0 | - | - | - | 2026-12-18 | - | - | - | $1.68 / $5.28 | $0.312 / $2.10 | - | - |
+| GLM 5.3 [price: manual] | Z AI | zai.glm-5.3 | yes | no | yes | yes | 1M | 128K | 32.0 | - | - | - | 2026-12-18 | - | - | - | $1.68 / $5.28 | $0.312 / $2.10 | - | January 30, 2027 |

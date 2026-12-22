@@ -823,6 +823,45 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "Claude Opus 5.5",Anthropic,us-west-1,global,4,20,0.2,5,,,,Global CRIS
 "Claude Opus 5.5",Anthropic,us-west-2,regional,4.4,22,0.22,5.5,,,,Geo CRIS
 "Claude Opus 5.5",Anthropic,us-west-2,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,af-south-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,ap-east-2,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,ap-northeast-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,ap-northeast-2,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,ap-northeast-3,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,ap-south-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,ap-south-2,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,ap-southeast-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,ap-southeast-2,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,ap-southeast-3,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,ap-southeast-4,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,ap-southeast-5,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,ap-southeast-6,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,ap-southeast-7,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,ca-central-1,regional,4.4,22,0.22,5.5,,,,Geo CRIS
+"Claude Opus 5.6",Anthropic,ca-central-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,ca-west-1,regional,4.4,22,0.22,5.5,,,,Geo CRIS
+"Claude Opus 5.6",Anthropic,ca-west-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,eu-central-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,eu-central-2,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,eu-north-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,eu-south-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,eu-south-2,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,eu-west-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,eu-west-2,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,eu-west-3,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,il-central-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,me-central-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,me-south-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,mx-central-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,sa-east-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,us-east-1,regional,4.4,22,0.22,5.5,,,,Geo CRIS
+"Claude Opus 5.6",Anthropic,us-east-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,us-east-2,regional,4.4,22,0.22,5.5,,,,Geo CRIS
+"Claude Opus 5.6",Anthropic,us-east-2,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,us-west-1,regional,4.4,22,0.22,5.5,,,,Geo CRIS
+"Claude Opus 5.6",Anthropic,us-west-1,global,4,20,0.2,5,,,,Global CRIS
+"Claude Opus 5.6",Anthropic,us-west-2,regional,4.4,22,0.22,5.5,,,,Geo CRIS
+"Claude Opus 5.6",Anthropic,us-west-2,global,4,20,0.2,5,,,,Global CRIS
 "Claude Sonnet 4.5",Anthropic,af-south-1,global,3,15,0.3,3.75,,,,Global CRIS
 "Claude Sonnet 4.5",Anthropic,ap-east-2,global,3,15,0.3,3.75,,,,Global CRIS
 "Claude Sonnet 4.5",Anthropic,ap-northeast-1,regional,3.3,16.5,0.33,4.125,,,,Geo CRIS
@@ -1029,6 +1068,47 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "Claude Sonnet 5.5",Anthropic,us-west-1,global,2,10,0.1,2.5,,,,Global CRIS
 "Claude Sonnet 5.5",Anthropic,us-west-2,regional,2.2,11,0.11,2.75,,,,Geo CRIS
 "Claude Sonnet 5.5",Anthropic,us-west-2,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,af-south-1,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,ap-east-2,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,ap-northeast-1,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,ap-northeast-2,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,ap-northeast-3,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,ap-south-1,regional,2.2,11,0.11,2.75,,,,Geo CRIS
+"Claude Sonnet 5.6",Anthropic,ap-south-1,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,ap-south-2,regional,2.2,11,0.11,2.75,,,,Geo CRIS
+"Claude Sonnet 5.6",Anthropic,ap-south-2,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,ap-southeast-1,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,ap-southeast-2,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,ap-southeast-3,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,ap-southeast-4,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,ap-southeast-5,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,ap-southeast-6,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,ap-southeast-7,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,ca-central-1,regional,2.2,11,0.11,2.75,,,,Geo CRIS
+"Claude Sonnet 5.6",Anthropic,ca-central-1,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,ca-west-1,regional,2.2,11,0.11,2.75,,,,Geo CRIS
+"Claude Sonnet 5.6",Anthropic,ca-west-1,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,eu-central-1,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,eu-central-2,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,eu-north-1,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,eu-south-1,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,eu-south-2,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,eu-west-1,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,eu-west-2,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,eu-west-3,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,il-central-1,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,me-central-1,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,me-south-1,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,mx-central-1,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,sa-east-1,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,us-east-1,regional,2.2,11,0.11,2.75,,,,Geo CRIS
+"Claude Sonnet 5.6",Anthropic,us-east-1,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,us-east-2,regional,2.2,11,0.11,2.75,,,,Geo CRIS
+"Claude Sonnet 5.6",Anthropic,us-east-2,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,us-west-1,regional,2.2,11,0.11,2.75,,,,Geo CRIS
+"Claude Sonnet 5.6",Anthropic,us-west-1,global,2,10,0.1,2.5,,,,Global CRIS
+"Claude Sonnet 5.6",Anthropic,us-west-2,regional,2.2,11,0.11,2.75,,,,Geo CRIS
+"Claude Sonnet 5.6",Anthropic,us-west-2,global,2,10,0.1,2.5,,,,Global CRIS
 "Cohere Command R",Cohere,us-east-1,regional,0.5,1.5,,,,,,In-region
 "Cohere Command R",Cohere,us-west-2,regional,0.5,1.5,,,,,,In-region
 "Cohere Command R+",Cohere,us-east-1,regional,3,15,,,,,,In-region
@@ -1495,6 +1575,43 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "NVIDIA Nemotron Nano 2 VL",NVIDIA,us-east-1,regional,0.2,0.6,,,,,,In-region
 "NVIDIA Nemotron Nano 2 VL",NVIDIA,us-east-2,regional,0.2,0.6,,,,,,In-region
 "NVIDIA Nemotron Nano 2 VL",NVIDIA,us-west-2,regional,0.2,0.6,,,,,,In-region
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,af-south-1,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-east-2,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-northeast-1,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-northeast-2,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-northeast-3,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-south-1,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-south-2,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-1,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-2,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-3,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-4,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-5,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-6,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-7,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,ca-central-1,regional,44,220,2.2,55,272000,88,330,Geo CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,ca-central-1,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,ca-west-1,regional,44,220,2.2,55,272000,88,330,Geo CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,ca-west-1,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-central-1,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-central-2,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-north-1,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-south-1,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-south-2,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-west-1,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-west-2,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-west-3,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,il-central-1,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,mx-central-1,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,sa-east-1,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,us-east-1,regional,44,220,2.2,55,272000,88,330,In-region+Geo CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,us-east-1,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,us-east-2,regional,44,220,2.2,55,272000,88,330,Geo CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,us-east-2,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,us-west-1,regional,44,220,2.2,55,272000,88,330,Geo CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,us-west-1,global,40,200,2,50,272000,80,300,Global CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,us-west-2,regional,44,220,2.2,55,272000,88,330,Geo CRIS
+"Daybreak Red: GPT-6.2 Cyber",OpenAI,us-west-2,global,40,200,2,50,272000,80,300,Global CRIS
 "GPT OSS Safeguard 120B",OpenAI,ap-northeast-1,regional,0.18,0.73,,,,,,In-region
 "GPT OSS Safeguard 120B",OpenAI,ap-south-1,regional,0.18,0.71,,,,,,In-region
 "GPT OSS Safeguard 120B",OpenAI,ap-southeast-2,regional,0.1545,0.618,,,,,,In-region
@@ -1900,8 +2017,8 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "OpenAI GPT-6.1 Sol",OpenAI,eu-central-1,global,12,10,0.6,15,272000,24,15,Global CRIS
 "OpenAI GPT-6.1 Sol",OpenAI,eu-central-2,global,2,60,0.6,15,272000,4,90,Global CRIS
 "OpenAI GPT-6.1 Sol",OpenAI,eu-north-1,global,2,10,0.1,15,272000,24,90,Global CRIS
-"OpenAI GPT-6.1 Sol",OpenAI,eu-south-1,global,2,60,0.6,2.5,272000,4,15,Global CRIS
-"OpenAI GPT-6.1 Sol",OpenAI,eu-south-2,global,12,10,0.6,15,272000,4,90,Global CRIS
+"OpenAI GPT-6.1 Sol",OpenAI,eu-south-1,global,2,10,0.6,15,272000,24,15,Global CRIS
+"OpenAI GPT-6.1 Sol",OpenAI,eu-south-2,global,2,60,0.1,15,272000,24,15,Global CRIS
 "OpenAI GPT-6.1 Sol",OpenAI,eu-west-1,global,2,60,0.1,15,272000,4,90,Global CRIS
 "OpenAI GPT-6.1 Sol",OpenAI,eu-west-2,global,2,60,0.1,15,272000,24,90,Global CRIS
 "OpenAI GPT-6.1 Sol",OpenAI,eu-west-3,global,12,10,0.1,15,272000,24,15,Global CRIS
@@ -1974,8 +2091,8 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "OpenAI GPT-6.2 Astra",OpenAI,eu-central-1,global,24,120,1.2,10,272000,16,60,Global CRIS
 "OpenAI GPT-6.2 Astra",OpenAI,eu-central-2,global,8,120,1.2,10,272000,16,60,Global CRIS
 "OpenAI GPT-6.2 Astra",OpenAI,eu-north-1,global,8,120,1.2,30,272000,16,180,Global CRIS
-"OpenAI GPT-6.2 Astra",OpenAI,eu-south-1,global,8,40,0.4,30,272000,48,180,Global CRIS
-"OpenAI GPT-6.2 Astra",OpenAI,eu-south-2,global,24,120,1.2,30,272000,48,180,Global CRIS
+"OpenAI GPT-6.2 Astra",OpenAI,eu-south-1,global,24,120,0.4,30,272000,48,180,Global CRIS
+"OpenAI GPT-6.2 Astra",OpenAI,eu-south-2,global,24,40,0.4,30,272000,48,180,Global CRIS
 "OpenAI GPT-6.2 Astra",OpenAI,eu-west-1,global,24,120,0.4,10,272000,48,60,Global CRIS
 "OpenAI GPT-6.2 Astra",OpenAI,eu-west-2,global,8,40,1.2,10,272000,16,180,Global CRIS
 "OpenAI GPT-6.2 Astra",OpenAI,eu-west-3,global,8,40,0.4,10,272000,16,180,Global CRIS
@@ -2041,9 +2158,9 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "OpenAI GPT-6.3 Astra",OpenAI,ap-southeast-5,global,8,40,0.4,10,272000,16,60,Global CRIS
 "OpenAI GPT-6.3 Astra",OpenAI,ap-southeast-6,global,8,40,0.4,10,272000,16,60,Global CRIS
 "OpenAI GPT-6.3 Astra",OpenAI,ap-southeast-7,global,8,40,0.4,10,272000,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ca-central-1,regional,8.8,44,0.44,11,272000,17.6,66,In-region+Geo CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ca-central-1,regional,8.8,44,0.44,11,272000,17.6,66,Geo CRIS
 "OpenAI GPT-6.3 Astra",OpenAI,ca-central-1,global,8,40,0.4,10,272000,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,ca-west-1,regional,8.8,44,0.44,11,272000,17.6,66,In-region+Geo CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,ca-west-1,regional,8.8,44,0.44,11,272000,17.6,66,Geo CRIS
 "OpenAI GPT-6.3 Astra",OpenAI,ca-west-1,global,8,40,0.4,10,272000,16,60,Global CRIS
 "OpenAI GPT-6.3 Astra",OpenAI,eu-central-1,global,8,40,0.4,10,272000,16,60,Global CRIS
 "OpenAI GPT-6.3 Astra",OpenAI,eu-central-2,global,8,40,0.4,10,272000,16,60,Global CRIS
@@ -2058,11 +2175,11 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "OpenAI GPT-6.3 Astra",OpenAI,sa-east-1,global,8,40,0.4,10,272000,16,60,Global CRIS
 "OpenAI GPT-6.3 Astra",OpenAI,us-east-1,regional,8.8,44,0.44,11,272000,17.6,66,In-region+Geo CRIS
 "OpenAI GPT-6.3 Astra",OpenAI,us-east-1,global,8,40,0.4,10,272000,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,us-east-2,regional,8.8,44,0.44,11,272000,17.6,66,In-region+Geo CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,us-east-2,regional,8.8,44,0.44,11,272000,17.6,66,Geo CRIS
 "OpenAI GPT-6.3 Astra",OpenAI,us-east-2,global,8,40,0.4,10,272000,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,us-west-1,regional,8.8,44,0.44,11,272000,17.6,66,In-region+Geo CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,us-west-1,regional,8.8,44,0.44,11,272000,17.6,66,Geo CRIS
 "OpenAI GPT-6.3 Astra",OpenAI,us-west-1,global,8,40,0.4,10,272000,16,60,Global CRIS
-"OpenAI GPT-6.3 Astra",OpenAI,us-west-2,regional,8.8,44,0.44,11,272000,17.6,66,In-region+Geo CRIS
+"OpenAI GPT-6.3 Astra",OpenAI,us-west-2,regional,8.8,44,0.44,11,272000,17.6,66,Geo CRIS
 "OpenAI GPT-6.3 Astra",OpenAI,us-west-2,global,8,40,0.4,10,272000,16,60,Global CRIS
 "Qwen3 235B A22B 2507",Qwen,ap-northeast-1,regional,0.27,1.06,,,,,,In-region
 "Qwen3 235B A22B 2507",Qwen,ap-south-1,regional,0.26,1.04,,,,,,In-region
@@ -2111,6 +2228,16 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "Qwen3 Coder Next",Qwen,ap-southeast-2,regional,0.52,1.24,,,,,,In-region
 "Qwen3 Coder Next",Qwen,eu-west-2,regional,0.78,1.86,,,,,,In-region
 "Qwen3 Coder Next",Qwen,us-east-1,regional,0.5,1.2,,,,,,In-region
+"Qwen3 Next 80B A3B",Qwen,ap-northeast-1,regional,0.168,1.44,,,,,,In-region
+"Qwen3 Next 80B A3B",Qwen,ap-south-1,regional,0.168,1.44,,,,,,In-region
+"Qwen3 Next 80B A3B",Qwen,ap-southeast-2,regional,0.1442,1.236,,,,,,In-region
+"Qwen3 Next 80B A3B",Qwen,eu-south-1,regional,0.168,1.44,,,,,,In-region
+"Qwen3 Next 80B A3B",Qwen,eu-west-1,regional,0.168,1.44,,,,,,In-region
+"Qwen3 Next 80B A3B",Qwen,eu-west-2,regional,0.217,1.86,,,,,,In-region
+"Qwen3 Next 80B A3B",Qwen,sa-east-1,regional,0.168,1.44,,,,,,In-region
+"Qwen3 Next 80B A3B",Qwen,us-east-1,regional,0.14,1.2,,,,,,In-region
+"Qwen3 Next 80B A3B",Qwen,us-east-2,regional,0.14,1.2,,,,,,In-region
+"Qwen3 Next 80B A3B",Qwen,us-west-2,regional,0.14,1.2,,,,,,In-region
 "Qwen3 VL 235B A22B",Qwen,ap-northeast-1,regional,0.64,3.22,,,,,,In-region
 "Qwen3 VL 235B A22B",Qwen,ap-south-1,regional,0.62,3.13,,,,,,In-region
 "Qwen3 VL 235B A22B",Qwen,ap-southeast-2,regional,0.5459,2.7398,,,,,,In-region
@@ -2121,16 +2248,6 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "Qwen3 VL 235B A22B",Qwen,us-east-1,regional,0.53,2.66,,,,,,In-region
 "Qwen3 VL 235B A22B",Qwen,us-east-2,regional,0.53,2.66,,,,,,In-region
 "Qwen3 VL 235B A22B",Qwen,us-west-2,regional,0.53,2.66,,,,,,In-region
-"qwen3-next-80b-a3b",Qwen,ap-northeast-1,regional,0.168,1.44,,,,,,In-region
-"qwen3-next-80b-a3b",Qwen,ap-south-1,regional,0.168,1.44,,,,,,In-region
-"qwen3-next-80b-a3b",Qwen,ap-southeast-2,regional,0.1442,1.236,,,,,,In-region
-"qwen3-next-80b-a3b",Qwen,eu-south-1,regional,0.168,1.44,,,,,,In-region
-"qwen3-next-80b-a3b",Qwen,eu-west-1,regional,0.168,1.44,,,,,,In-region
-"qwen3-next-80b-a3b",Qwen,eu-west-2,regional,0.217,1.86,,,,,,In-region
-"qwen3-next-80b-a3b",Qwen,sa-east-1,regional,0.168,1.44,,,,,,In-region
-"qwen3-next-80b-a3b",Qwen,us-east-1,regional,0.14,1.2,,,,,,In-region
-"qwen3-next-80b-a3b",Qwen,us-east-2,regional,0.14,1.2,,,,,,In-region
-"qwen3-next-80b-a3b",Qwen,us-west-2,regional,0.14,1.2,,,,,,In-region
 "TwelveLabs Pegasus 1.2",TwelveLabs,af-south-1,global,,7.5,,,,,,Global CRIS
 "TwelveLabs Pegasus 1.2",TwelveLabs,ap-east-2,global,,7.5,,,,,,Global CRIS
 "TwelveLabs Pegasus 1.2",TwelveLabs,ap-northeast-1,global,,7.5,,,,,,Global CRIS

@@ -1,6 +1,17 @@
 # Recent changes to the Bedrock model data
 
-New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-21.
+New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-22.
+
+## 2026-12-22
+
+### New models (3)
+- Claude Opus 5.6 (Anthropic)
+- Claude Sonnet 5.6 (Anthropic)
+- Daybreak Red: GPT-6.2 Cyber (OpenAI)
+
+### Price changes (2 models)
+- OpenAI GPT-6.1 Sol: eu-south-1 global output $60 → $10 (+3 more prices)
+- OpenAI GPT-6.2 Astra: eu-south-1 global input $8 → $24 (+3 more prices)
 
 ## 2026-12-19
 
