@@ -1575,43 +1575,6 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "NVIDIA Nemotron Nano 2 VL",NVIDIA,us-east-1,regional,0.2,0.6,,,,,,In-region
 "NVIDIA Nemotron Nano 2 VL",NVIDIA,us-east-2,regional,0.2,0.6,,,,,,In-region
 "NVIDIA Nemotron Nano 2 VL",NVIDIA,us-west-2,regional,0.2,0.6,,,,,,In-region
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,af-south-1,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-east-2,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-northeast-1,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-northeast-2,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-northeast-3,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-south-1,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-south-2,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-1,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-2,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-3,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-4,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-5,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-6,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-7,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,ca-central-1,regional,44,220,2.2,55,272000,88,330,Geo CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,ca-central-1,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,ca-west-1,regional,44,220,2.2,55,272000,88,330,Geo CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,ca-west-1,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-central-1,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-central-2,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-north-1,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-south-1,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-south-2,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-west-1,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-west-2,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-west-3,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,il-central-1,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,mx-central-1,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,sa-east-1,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,us-east-1,regional,44,220,2.2,55,272000,88,330,In-region+Geo CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,us-east-1,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,us-east-2,regional,44,220,2.2,55,272000,88,330,Geo CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,us-east-2,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,us-west-1,regional,44,220,2.2,55,272000,88,330,Geo CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,us-west-1,global,40,200,2,50,272000,80,300,Global CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,us-west-2,regional,44,220,2.2,55,272000,88,330,Geo CRIS
-"Daybreak Red: GPT-6.2 Cyber",OpenAI,us-west-2,global,40,200,2,50,272000,80,300,Global CRIS
 "GPT OSS Safeguard 120B",OpenAI,ap-northeast-1,regional,0.18,0.73,,,,,,In-region
 "GPT OSS Safeguard 120B",OpenAI,ap-south-1,regional,0.18,0.71,,,,,,In-region
 "GPT OSS Safeguard 120B",OpenAI,ap-southeast-2,regional,0.1545,0.618,,,,,,In-region
@@ -1848,6 +1811,43 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "OpenAI Daybreak Red: GPT-6 Cyber",OpenAI,us-west-1,global,20,100,2,25,,40,150,Global CRIS
 "OpenAI Daybreak Red: GPT-6 Cyber",OpenAI,us-west-2,regional,22,110,2.2,27.5,,44,165,Geo CRIS
 "OpenAI Daybreak Red: GPT-6 Cyber",OpenAI,us-west-2,global,20,100,2,25,,40,150,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,af-south-1,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-east-2,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-northeast-1,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-northeast-2,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-northeast-3,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-south-1,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-south-2,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-1,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-2,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-3,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-4,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-5,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-6,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,ap-southeast-7,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,ca-central-1,regional,44,220,2.2,55,272000,88,330,Geo CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,ca-central-1,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,ca-west-1,regional,44,220,2.2,55,272000,88,330,Geo CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,ca-west-1,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-central-1,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-central-2,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-north-1,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-south-1,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-south-2,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-west-1,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-west-2,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,eu-west-3,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,il-central-1,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,mx-central-1,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,sa-east-1,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,us-east-1,regional,44,220,2.2,55,272000,88,330,In-region+Geo CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,us-east-1,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,us-east-2,regional,44,220,2.2,55,272000,88,330,Geo CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,us-east-2,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,us-west-1,regional,44,220,2.2,55,272000,88,330,Geo CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,us-west-1,global,40,200,2,50,272000,80,300,Global CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,us-west-2,regional,44,220,2.2,55,272000,88,330,Geo CRIS
+"OpenAI Daybreak Red: GPT-6.2 Cyber",OpenAI,us-west-2,global,40,200,2,50,272000,80,300,Global CRIS
 "OpenAI GPT-5.5",OpenAI,us-east-1,regional,5.5,33,,,272000,1.1,49.5,In-region+Geo CRIS
 "OpenAI GPT-5.5",OpenAI,us-east-2,regional,0.55,33,,,272000,11,49.5,In-region+Geo CRIS
 "OpenAI GPT-5.6 Sol",OpenAI,ap-east-2,global,5,30,0.5,6.25,272000,10,45,Global CRIS
@@ -2228,16 +2228,6 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "Qwen3 Coder Next",Qwen,ap-southeast-2,regional,0.52,1.24,,,,,,In-region
 "Qwen3 Coder Next",Qwen,eu-west-2,regional,0.78,1.86,,,,,,In-region
 "Qwen3 Coder Next",Qwen,us-east-1,regional,0.5,1.2,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,ap-northeast-1,regional,0.168,1.44,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,ap-south-1,regional,0.168,1.44,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,ap-southeast-2,regional,0.1442,1.236,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,eu-south-1,regional,0.168,1.44,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,eu-west-1,regional,0.168,1.44,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,eu-west-2,regional,0.217,1.86,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,sa-east-1,regional,0.168,1.44,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,us-east-1,regional,0.14,1.2,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,us-east-2,regional,0.14,1.2,,,,,,In-region
-"Qwen3 Next 80B A3B",Qwen,us-west-2,regional,0.14,1.2,,,,,,In-region
 "Qwen3 VL 235B A22B",Qwen,ap-northeast-1,regional,0.64,3.22,,,,,,In-region
 "Qwen3 VL 235B A22B",Qwen,ap-south-1,regional,0.62,3.13,,,,,,In-region
 "Qwen3 VL 235B A22B",Qwen,ap-southeast-2,regional,0.5459,2.7398,,,,,,In-region
@@ -2248,6 +2238,16 @@ model,provider,region,scope,input,output,cache_read,cache_write,long_context_thr
 "Qwen3 VL 235B A22B",Qwen,us-east-1,regional,0.53,2.66,,,,,,In-region
 "Qwen3 VL 235B A22B",Qwen,us-east-2,regional,0.53,2.66,,,,,,In-region
 "Qwen3 VL 235B A22B",Qwen,us-west-2,regional,0.53,2.66,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,ap-northeast-1,regional,0.168,1.44,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,ap-south-1,regional,0.168,1.44,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,ap-southeast-2,regional,0.1442,1.236,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,eu-south-1,regional,0.168,1.44,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,eu-west-1,regional,0.168,1.44,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,eu-west-2,regional,0.217,1.86,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,sa-east-1,regional,0.168,1.44,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,us-east-1,regional,0.14,1.2,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,us-east-2,regional,0.14,1.2,,,,,,In-region
+"qwen3-next-80b-a3b",Qwen,us-west-2,regional,0.14,1.2,,,,,,In-region
 "TwelveLabs Pegasus 1.2",TwelveLabs,af-south-1,global,,7.5,,,,,,Global CRIS
 "TwelveLabs Pegasus 1.2",TwelveLabs,ap-east-2,global,,7.5,,,,,,Global CRIS
 "TwelveLabs Pegasus 1.2",TwelveLabs,ap-northeast-1,global,,7.5,,,,,,Global CRIS

@@ -1,6 +1,14 @@
 # Recent changes to the Bedrock model data
 
-New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-22.
+New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-23.
+
+## 2026-12-23
+
+### New models (4)
+- [AWS GovCloud (US)] OpenAI GPT-5.4 (Other)
+- [AWS GovCloud (US)] OpenAI GPT-5.6 Cyber (Other)
+- [AWS GovCloud (US)] OpenAI GPT-5.6 Luna (Other)
+- [AWS GovCloud (US)] OpenAI GPT-5.6 Terra (Other)
 
 ## 2026-12-22
 
