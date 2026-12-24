@@ -1,6 +1,12 @@
 # Recent changes to the Bedrock model data
 
-New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-23.
+New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-24.
+
+## 2026-12-24
+
+### Availability changes (2 models)
+- Claude Fable 5.2: geo regions 8 → 16
+- Claude Mythos 5.2: geo regions 8 → 16
 
 ## 2026-12-23
 
