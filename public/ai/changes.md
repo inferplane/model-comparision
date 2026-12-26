@@ -1,6 +1,6 @@
 # Recent changes to the Bedrock model data
 
-New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-25.
+New and removed models, price changes (Standard tier, input/output/cache read), and changes in how many Regions offer In-region / Geo / Global CRIS. Newest first. Only days where something changed are listed. Updated 2026-12-26.
 
 ## 2026-12-24
 
@@ -113,8 +113,3 @@ New and removed models, price changes (Standard tier, input/output/cache read), 
 
 ### Removed models (1)
 - Nova Premier (Amazon)
-
-## 2026-11-25
-
-### Availability changes (1 models)
-- OpenAI Daybreak Red: GPT-5.6 Cyber: geo regions 0 → 2
