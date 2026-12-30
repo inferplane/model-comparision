@@ -1,6 +1,6 @@
 # Amazon Bedrock model comparison: me-south-1
 
-Generated 2026-12-29 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 54 models that can be invoked from **me-south-1** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
+Generated 2026-12-30 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 54 models that can be invoked from **me-south-1** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
 
 ## How to read this
 
@@ -28,8 +28,8 @@ Generated 2026-12-29 from the AWS Price List, AWS Bedrock model cards, and Artif
 - Claude Opus 5 (Anthropic): Intelligence 44.0, cheapest 4:1 blended $9.00 per 1M tokens
 - Kimi K3.1 (Moonshot AI): Intelligence 43.0, cheapest 4:1 blended $7.20 per 1M tokens
 - Claude Haiku 5.5 (Anthropic): Intelligence 34.0, cheapest 4:1 blended $0.18 per 1M tokens
-- GPT-5.6 Terra (OpenAI): Intelligence 32.0, cheapest 4:1 blended $4.00 per 1M tokens
-- GPT-5.6 Luna (OpenAI): Intelligence 24.0, cheapest 4:1 blended $0.40 per 1M tokens
+- OpenAI GPT-5.6 Terra (OpenAI): Intelligence 32.0, cheapest 4:1 blended $4.00 per 1M tokens
+- OpenAI GPT-5.6 Luna (OpenAI): Intelligence 24.0, cheapest 4:1 blended $0.40 per 1M tokens
 - Nova 2.0 Omni (Amazon): Intelligence 8.2, cheapest 4:1 blended $0.78 per 1M tokens
 
 ## Cost/performance frontier in me-south-1
@@ -88,9 +88,9 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | Mistral Large 2407 | Mistral | - | yes | yes? | yes? | no | 미확인 | 미확인 | 6.8 | - | - | - | 2026-11-10 | - | - | - | - | - | - | - |
 | Kimi K3 | Moonshot AI | moonshotai.kimi-k3 | yes | no | no | yes | 1M | 128K | - | - | - | 57 | 2026-12-10 | - | $3.30 / $16.50 | $0.33 / $4.125 | $3.00 / $15.00 | $0.30 / $3.75 | - | January 30, 2027 |
 | Kimi K3.1 [price: manual] | Moonshot AI | moonshotai.kimi-k3.1 | yes | no | no | yes | 1M | 1.05M | 43.0 | - | - | - | - | - | - | - | $4.00 / $20.00 | $0.20 / $5.00 | - | - |
-| GPT-5.6 Luna | OpenAI | openai.gpt-5.6-luna | no | no | no | yes | 1.05M | 128K | 24.0 | - | - | - | 2026-12-18 | - | - | - | $0.20 / $1.20 | $0.02 / $0.25 | >272K global $0.40 / $1.80 | - |
-| GPT-5.6 Terra | OpenAI | openai.gpt-5.6-terra | no | no | no | yes | 1.05M | 128K | 32.0 | - | - | - | 2026-12-18 | - | - | - | $2.00 / $12.00 | $0.20 / $2.50 | >272K global $4.00 / $18.00 | - |
+| OpenAI GPT-5.6 Luna | OpenAI | openai.gpt-5.6-luna | no | no | no | yes | 1.05M | 128K | 24.0 | - | - | - | 2026-12-18 | - | - | - | $0.20 / $1.20 | $0.02 / $0.25 | >272K global $0.40 / $1.80 | - |
 | OpenAI GPT-5.6 Sol | OpenAI | openai.gpt-5.6-sol | no | no | no | yes | 1.05M | 128K | - | - | - | 121 | 2026-12-10 | - | - | - | $5.00 / $30.00 | $0.50 / $6.25 | >272K global $10.00 / $45.00 | - |
+| OpenAI GPT-5.6 Terra | OpenAI | openai.gpt-5.6-terra | no | no | no | yes | 1.05M | 128K | 32.0 | - | - | - | 2026-12-18 | - | - | - | $2.00 / $12.00 | $0.20 / $2.50 | >272K global $4.00 / $18.00 | - |
 | [AWS GovCloud (US)] OpenAI GPT-5.4 | Other | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | - | - | - | - | - | - | - | - | - |
 | [AWS GovCloud (US)] OpenAI GPT-5.6 Cyber | Other | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | - | - | - | - | - | - | - | - | - |
 | [AWS GovCloud (US)] OpenAI GPT-5.6 Luna | Other | - | yes | yes? | yes? | no | 미확인 | 미확인 | - | - | - | - | - | - | - | - | - | - | - | - |
