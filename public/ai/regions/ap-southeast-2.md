@@ -1,6 +1,6 @@
 # Amazon Bedrock model comparison: ap-southeast-2
 
-Generated 2026-12-30 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 113 models that can be invoked from **ap-southeast-2** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
+Generated 2026-12-31 from the AWS Price List, AWS Bedrock model cards, and Artificial Analysis. Interactive version: https://inferplane.github.io/model-comparision/ . This file lists the 113 models that can be invoked from **ap-southeast-2** by at least one method. Other regions: https://inferplane.github.io/model-comparision/ai/ . Per-region prices for every model: https://inferplane.github.io/model-comparision/ai/prices.csv . Full data: https://inferplane.github.io/model-comparision/data/models.json .
 
 ## How to read this
 
@@ -123,8 +123,8 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | NVIDIA Nemotron Nano 2 VL | NVIDIA | nvidia.nemotron-nano-12b-v2 | yes | yes | no | no | 128K | 8K | 7.5 | - | - | - | 2026-11-10 | - | $0.206 / $0.618 | - | - | - | - | March 30, 2027 |
 | GPT OSS Safeguard 120B | OpenAI | openai.gpt-oss-safeguard-120b | yes | yes | no | no | 128K | 16K | - | - | - | - | - | - | $0.1545 / $0.618 | - | - | - | - | - |
 | GPT OSS Safeguard 20B | OpenAI | openai.gpt-oss-safeguard-20b | yes | yes | no | no | 128K | 16K | - | - | - | - | - | - | $0.0721 / $0.206 | - | - | - | - | - |
-| gpt-oss-120b | OpenAI | openai.gpt-oss-120b | yes | yes | no | no | 128K | 16K | 4.0 | - | - | - | 2026-12-18 | - | $0.1545 / $0.618 | - | - | - | - | - |
-| gpt-oss-20b | OpenAI | openai.gpt-oss-20b-1:0 | yes | yes | no | no | 128K | 16K | - | - | - | 147 | 2026-12-10 | - | $0.0721 / $0.309 | - | - | - | - | - |
+| gpt-oss-120b | OpenAI | openai.gpt-oss-120b-1:0 | yes | yes | no | no | 128K | 16K | 4.0 | - | - | - | 2026-12-18 | - | $0.1545 / $0.618 | - | - | - | - | - |
+| gpt-oss-20b | OpenAI | openai.gpt-oss-20b | yes | yes | no | no | 128K | 16K | - | - | - | 147 | 2026-12-10 | - | $0.0721 / $0.309 | - | - | - | - | - |
 | OpenAI Daybreak Blue: GPT-6 Luna | OpenAI | openai.gpt-daybreak-blue-6-luna | no | no | no | yes | 1.05M | 128K | - | - | - | - | - | - | - | - | $0.10 / $0.50 | $0.01 / $0.125 | >? global $0.20 / $0.75 | - |
 | OpenAI Daybreak Blue: GPT-6 Sol | OpenAI | openai.gpt-daybreak-blue-6-sol | no | no | no | yes | 1.05M | 128K | - | - | - | - | - | - | - | - | $2.00 / $10.00 | $0.20 / $2.50 | >? global $4.00 / $15.00 | - |
 | OpenAI Daybreak Red: GPT-6 Cyber | OpenAI | openai.gpt-6-cyber | no | no | no | yes | 1.05M | 128K | - | - | - | - | - | - | - | - | $20.00 / $100 | $2.00 / $25.00 | >? global $40.00 / $150 | - |
