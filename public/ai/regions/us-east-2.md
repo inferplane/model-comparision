@@ -136,8 +136,8 @@ No other model here is both cheaper and higher scoring than these (sorted by pri
 | NVIDIA Nemotron Nano 2 VL | NVIDIA | nvidia.nemotron-nano-12b-v2 | yes | yes | no | no | 128K | 8K | 7.5 | - | - | - | 2026-11-10 | - | $0.20 / $0.60 | - | - | - | - | March 30, 2027 |
 | GPT OSS Safeguard 120B | OpenAI | openai.gpt-oss-safeguard-120b | yes | yes | no | no | 128K | 16K | - | - | - | - | - | - | $0.15 / $0.60 | - | - | - | - | - |
 | GPT OSS Safeguard 20B | OpenAI | openai.gpt-oss-safeguard-20b | yes | yes | no | no | 128K | 16K | - | - | - | - | - | - | $0.07 / $0.20 | - | - | - | - | - |
-| gpt-oss-120b | OpenAI | openai.gpt-oss-120b | yes | yes | no | no | 128K | 16K | 4.0 | - | - | - | 2026-12-18 | - | $0.15 / $0.60 | - | - | - | - | - |
-| gpt-oss-20b | OpenAI | openai.gpt-oss-20b-1:0 | yes | yes | no | no | 128K | 16K | - | - | - | 147 | 2026-12-10 | - | $0.07 / $0.30 | - | - | - | - | - |
+| gpt-oss-120b | OpenAI | openai.gpt-oss-120b-1:0 | yes | yes | no | no | 128K | 16K | 4.0 | - | - | - | 2026-12-18 | - | $0.15 / $0.60 | - | - | - | - | - |
+| gpt-oss-20b | OpenAI | openai.gpt-oss-20b | yes | yes | no | no | 128K | 16K | - | - | - | 147 | 2026-12-10 | - | $0.07 / $0.30 | - | - | - | - | - |
 | OpenAI Daybreak Blue: GPT-5.6 Sol | OpenAI | openai.gpt-daybreak-blue-5.6-sol | no | yes (mantle endpoint only) | no | no | 1.05M | 미확인 | - | - | - | - | - | - | $5.50 / $33.00 | $0.55 / $6.875 | $5.00 / $30.00 | $0.50 / $6.25 | >272K $11.00 / $49.50 | - |
 | OpenAI Daybreak Blue: GPT-6 Luna | OpenAI | openai.gpt-daybreak-blue-6-luna | no | no | yes | yes | 1.05M | 128K | - | - | - | - | - | - | $0.11 / $0.55 | $0.011 / $0.1375 | $0.10 / $0.50 | $0.01 / $0.125 | >? $0.22 / $0.825 | - |
 | OpenAI Daybreak Blue: GPT-6 Sol | OpenAI | openai.gpt-daybreak-blue-6-sol | no | no | yes | yes | 1.05M | 128K | - | - | - | - | - | - | $2.20 / $11.00 | $0.22 / $2.75 | $2.00 / $10.00 | $0.20 / $2.50 | >? $4.40 / $16.50 | - |
